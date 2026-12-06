@@ -17006,5 +17006,4273 @@
     }
    ]
   }
+ ],
+ "3": [
+  {
+   "en": "to meet a deadline",
+   "fr": "respecter une échéance",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to miss a deadline",
+   "fr": "manquer une échéance",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to set a deadline",
+   "fr": "fixer une échéance",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to hold a meeting",
+   "fr": "tenir une réunion",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to chair a meeting",
+   "fr": "présider une réunion",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to attend a meeting",
+   "fr": "assister à une réunion",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to take minutes",
+   "fr": "rédiger le compte rendu",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to raise an issue",
+   "fr": "soulever un problème",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to address an issue",
+   "fr": "traiter un problème",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to reach an agreement",
+   "fr": "parvenir à un accord",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to draw up a contract",
+   "fr": "rédiger un contrat",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to meet a target",
+   "fr": "atteindre un objectif",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to fall short of a target",
+   "fr": "ne pas atteindre un objectif",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to make a decision",
+   "fr": "prendre une décision",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to take responsibility",
+   "fr": "assumer la responsabilité",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to delegate a task",
+   "fr": "déléguer une tâche",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to follow up on something",
+   "fr": "assurer le suivi de quelque chose",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to keep someone posted",
+   "fr": "tenir quelqu'un informé",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to touch base",
+   "fr": "faire un point rapide",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to run behind schedule",
+   "fr": "avoir du retard sur le calendrier",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to allocate a budget",
+   "fr": "allouer un budget",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to cut costs",
+   "fr": "réduire les coûts",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to break even",
+   "fr": "atteindre l'équilibre",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to sign off on something",
+   "fr": "valider quelque chose",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to escalate a matter",
+   "fr": "faire remonter un dossier",
+   "cat": "Collocations — travail"
+  },
+  {
+   "en": "to launch a campaign",
+   "fr": "lancer une campagne",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to roll out a product",
+   "fr": "déployer un produit",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to unveil a collection",
+   "fr": "dévoiler une collection",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to build brand awareness",
+   "fr": "développer la notoriété",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to raise brand awareness",
+   "fr": "accroître la notoriété",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to gain market share",
+   "fr": "gagner des parts de marché",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to lose market share",
+   "fr": "perdre des parts de marché",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to target an audience",
+   "fr": "cibler un public",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to reach an audience",
+   "fr": "toucher un public",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to drive sales",
+   "fr": "stimuler les ventes",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to boost footfall",
+   "fr": "augmenter la fréquentation",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to position a brand",
+   "fr": "positionner une marque",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to reposition a brand",
+   "fr": "repositionner une marque",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to carry out a survey",
+   "fr": "mener une enquête",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to run a focus group",
+   "fr": "animer un groupe de discussion",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to track performance",
+   "fr": "suivre les performances",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to meet consumer expectations",
+   "fr": "répondre aux attentes des consommateurs",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to tap into a trend",
+   "fr": "surfer sur une tendance",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to set a brand apart",
+   "fr": "distinguer une marque",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to dilute a brand",
+   "fr": "diluer une marque",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to secure an endorsement",
+   "fr": "obtenir un parrainage",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to generate buzz",
+   "fr": "faire parler de soi",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to curate a selection",
+   "fr": "composer une sélection",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "to phase out a line",
+   "fr": "retirer progressivement une gamme",
+   "cat": "Collocations — marketing"
+  },
+  {
+   "en": "a fragrance",
+   "fr": "un parfum, une fragrance",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a scent",
+   "fr": "une senteur",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a note",
+   "fr": "une note",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "the top notes",
+   "fr": "les notes de tête",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "the heart notes",
+   "fr": "les notes de cœur",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "the base notes",
+   "fr": "les notes de fond",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a blend",
+   "fr": "un accord, un mélange",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a perfumer",
+   "fr": "un parfumeur",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a nose",
+   "fr": "un nez (le créateur)",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "the sillage",
+   "fr": "le sillage",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "the longevity",
+   "fr": "la tenue",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a signature scent",
+   "fr": "un parfum signature",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "eau de parfum",
+   "fr": "l'eau de parfum",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "eau de toilette",
+   "fr": "l'eau de toilette",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a woody fragrance",
+   "fr": "un parfum boisé",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a floral fragrance",
+   "fr": "un parfum floral",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "an oriental fragrance",
+   "fr": "un parfum oriental",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a fresh fragrance",
+   "fr": "un parfum frais",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a powdery note",
+   "fr": "une note poudrée",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a musky note",
+   "fr": "une note musquée",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "to linger",
+   "fr": "persister (sur la peau)",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "to fade",
+   "fr": "s'estomper",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a flanker",
+   "fr": "une déclinaison",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a limited edition",
+   "fr": "une édition limitée",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a refill",
+   "fr": "une recharge",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "a decanter",
+   "fr": "un flacon à décanter",
+   "cat": "Parfumerie"
+  },
+  {
+   "en": "skincare",
+   "fr": "les soins de la peau",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a moisturiser",
+   "fr": "une crème hydratante",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a serum",
+   "fr": "un sérum",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a cleanser",
+   "fr": "un nettoyant",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a toner",
+   "fr": "une lotion tonique",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "an exfoliant",
+   "fr": "un exfoliant",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a formulation",
+   "fr": "une formulation",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "an active ingredient",
+   "fr": "un actif",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a texture",
+   "fr": "une texture",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "to absorb quickly",
+   "fr": "pénétrer rapidement",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a shade range",
+   "fr": "une gamme de teintes",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a swatch",
+   "fr": "un échantillon de teinte",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "coverage",
+   "fr": "la couvrance",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a matte finish",
+   "fr": "un fini mat",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a dewy finish",
+   "fr": "un fini glowy",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "cruelty-free",
+   "fr": "non testé sur les animaux",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "clean beauty",
+   "fr": "la beauté propre",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a dermatologist",
+   "fr": "un dermatologue",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "clinically proven",
+   "fr": "cliniquement prouvé",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a patch test",
+   "fr": "un test de tolérance",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a shelf life",
+   "fr": "une durée de conservation",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "refillable packaging",
+   "fr": "un emballage rechargeable",
+   "cat": "Cosmétique"
+  },
+  {
+   "en": "a flagship store",
+   "fr": "un magasin amiral",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a boutique",
+   "fr": "une boutique",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a counter",
+   "fr": "un comptoir, un stand",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a department store",
+   "fr": "un grand magasin",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "duty free",
+   "fr": "la détaxe",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a point of sale",
+   "fr": "un point de vente",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "merchandising",
+   "fr": "le merchandising",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a window display",
+   "fr": "une vitrine",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "in-store experience",
+   "fr": "l'expérience en magasin",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a clienteling approach",
+   "fr": "une approche de clientélisation",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "craftsmanship",
+   "fr": "le savoir-faire",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "heritage",
+   "fr": "le patrimoine de marque",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "exclusivity",
+   "fr": "l'exclusivité",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a price point",
+   "fr": "un niveau de prix",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a markup",
+   "fr": "une marge commerciale",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a wholesaler",
+   "fr": "un grossiste",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a distributor",
+   "fr": "un distributeur",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a supply chain",
+   "fr": "une chaîne d'approvisionnement",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "lead time",
+   "fr": "le délai de fabrication",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "stock levels",
+   "fr": "les niveaux de stock",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a sell-out rate",
+   "fr": "un taux d'écoulement",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "footfall",
+   "fr": "la fréquentation",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a loyalty scheme",
+   "fr": "un programme de fidélité",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a gift with purchase",
+   "fr": "un cadeau pour tout achat",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "an entry-level product",
+   "fr": "un produit d'appel",
+   "cat": "Le luxe et le commerce"
+  },
+  {
+   "en": "a sharp increase",
+   "fr": "une forte hausse",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a steady rise",
+   "fr": "une hausse régulière",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a slight dip",
+   "fr": "un léger recul",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a marked decline",
+   "fr": "une baisse marquée",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to level off",
+   "fr": "se stabiliser",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to peak",
+   "fr": "culminer",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to bottom out",
+   "fr": "toucher le fond",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "year on year",
+   "fr": "en glissement annuel",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "quarter on quarter",
+   "fr": "d'un trimestre à l'autre",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a like-for-like comparison",
+   "fr": "une comparaison à périmètre constant",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a forecast",
+   "fr": "une prévision",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a benchmark",
+   "fr": "une référence",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a breakdown",
+   "fr": "une ventilation",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "an outlier",
+   "fr": "une valeur aberrante",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a correlation",
+   "fr": "une corrélation",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a rough estimate",
+   "fr": "une estimation approximative",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "the bottom line",
+   "fr": "le résultat net",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "the top line",
+   "fr": "le chiffre d'affaires",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "a margin squeeze",
+   "fr": "une compression des marges",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to outperform",
+   "fr": "surperformer",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to underperform",
+   "fr": "sous-performer",
+   "cat": "Analyse et chiffres"
+  },
+  {
+   "en": "to streamline",
+   "fr": "rationaliser",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to leverage",
+   "fr": "tirer parti de",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to underpin",
+   "fr": "sous-tendre",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to undermine",
+   "fr": "saper",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to showcase",
+   "fr": "mettre en valeur",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to spearhead",
+   "fr": "piloter, mener",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to oversee",
+   "fr": "superviser",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to liaise with",
+   "fr": "assurer la liaison avec",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to iron out",
+   "fr": "aplanir",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to scale back",
+   "fr": "revoir à la baisse",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to ramp up",
+   "fr": "monter en puissance",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to hedge",
+   "fr": "se couvrir",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to pre-empt",
+   "fr": "anticiper, devancer",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to earmark",
+   "fr": "affecter, réserver",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to overhaul",
+   "fr": "refondre",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to consolidate",
+   "fr": "consolider",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to substantiate",
+   "fr": "étayer",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to reconcile",
+   "fr": "concilier",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to mitigate",
+   "fr": "atténuer",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to curtail",
+   "fr": "restreindre",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to forgo",
+   "fr": "renoncer à",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to entail",
+   "fr": "impliquer, supposer",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to warrant",
+   "fr": "justifier",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to hinge on",
+   "fr": "dépendre de",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "to account for",
+   "fr": "représenter, expliquer",
+   "cat": "Verbes de haut niveau"
+  },
+  {
+   "en": "arguably",
+   "fr": "sans doute, on peut soutenir que",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "admittedly",
+   "fr": "certes",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "by and large",
+   "fr": "dans l'ensemble",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "to a certain extent",
+   "fr": "dans une certaine mesure",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "all things considered",
+   "fr": "tout bien considéré",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "on second thoughts",
+   "fr": "à la réflexion",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "as it stands",
+   "fr": "en l'état",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "for the time being",
+   "fr": "pour le moment",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "not least because",
+   "fr": "notamment parce que",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "let alone",
+   "fr": "encore moins",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "if anything",
+   "fr": "si tant est que",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "to put it mildly",
+   "fr": "c'est le moins qu'on puisse dire",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "needless to say",
+   "fr": "inutile de préciser",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "bearing in mind",
+   "fr": "compte tenu de",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "with that in mind",
+   "fr": "dans cette optique",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "that said",
+   "fr": "cela dit",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "in due course",
+   "fr": "en temps voulu",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "at short notice",
+   "fr": "dans un délai très court",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "off the record",
+   "fr": "officieusement",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "broadly speaking",
+   "fr": "de manière générale",
+   "cat": "Nuances et registre"
+  },
+  {
+   "en": "a caveat",
+   "fr": "une réserve",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a trade-off",
+   "fr": "un compromis, un arbitrage",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a discrepancy",
+   "fr": "un écart, une divergence",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a shortfall",
+   "fr": "un déficit",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a bottleneck",
+   "fr": "un goulet d'étranglement",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a workaround",
+   "fr": "une solution de contournement",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a milestone",
+   "fr": "un jalon",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a stakeholder",
+   "fr": "une partie prenante",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a remit",
+   "fr": "un périmètre de responsabilité",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "leeway",
+   "fr": "une marge de manœuvre",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "groundwork",
+   "fr": "le travail préparatoire",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "momentum",
+   "fr": "la dynamique",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "leverage",
+   "fr": "l'influence, le levier",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "insight",
+   "fr": "un éclairage, une intuition",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "oversight",
+   "fr": "une omission, ou une surveillance",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "scrutiny",
+   "fr": "un examen minutieux",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "rationale",
+   "fr": "la logique sous-jacente",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "scope",
+   "fr": "le périmètre",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a hurdle",
+   "fr": "un obstacle",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a setback",
+   "fr": "un revers",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a windfall",
+   "fr": "une aubaine",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "a backlog",
+   "fr": "un arriéré",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "turnover",
+   "fr": "le chiffre d'affaires, ou la rotation du personnel",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "churn",
+   "fr": "l'attrition de la clientèle",
+   "cat": "Mots précis"
+  },
+  {
+   "en": "attrition",
+   "fr": "l'érosion",
+   "cat": "Mots précis"
+  }
+ ],
+ "p3": [
+  {
+   "en": "I will get back to you by the end of the day.",
+   "fr": "Je reviens vers vous d'ici la fin de journée."
+  },
+  {
+   "en": "Could you send the figures over before the meeting?",
+   "fr": "Pourriez-vous m'envoyer les chiffres avant la réunion ?"
+  },
+  {
+   "en": "I am afraid we will have to push the launch back.",
+   "fr": "Je crains que nous devions repousser le lancement."
+  },
+  {
+   "en": "Let us circle back to that once we have the data.",
+   "fr": "Revenons-y une fois que nous aurons les données."
+  },
+  {
+   "en": "That falls outside the scope of this project.",
+   "fr": "Cela sort du périmètre de ce projet."
+  },
+  {
+   "en": "We are still waiting on sign-off from legal.",
+   "fr": "Nous attendons toujours la validation du juridique."
+  },
+  {
+   "en": "I would rather we discussed this in person.",
+   "fr": "Je préférerais que nous en parlions de vive voix."
+  },
+  {
+   "en": "Thank you for flagging this so promptly.",
+   "fr": "Merci de l'avoir signalé aussi vite."
+  },
+  {
+   "en": "Apologies for the delay in getting back to you.",
+   "fr": "Veuillez m'excuser pour ce retard de réponse."
+  },
+  {
+   "en": "Please find the revised deck attached.",
+   "fr": "Vous trouverez ci-joint la présentation révisée."
+  },
+  {
+   "en": "I am copying in Sarah, who is handling distribution.",
+   "fr": "Je mets Sarah en copie, elle gère la distribution."
+  },
+  {
+   "en": "Would Thursday morning suit you?",
+   "fr": "Jeudi matin vous conviendrait-il ?"
+  },
+  {
+   "en": "Let me know if that works on your end.",
+   "fr": "Dites-moi si cela vous convient de votre côté."
+  },
+  {
+   "en": "We will need to revisit the budget accordingly.",
+   "fr": "Nous devrons revoir le budget en conséquence."
+  },
+  {
+   "en": "I have taken the liberty of drafting a first version.",
+   "fr": "Je me suis permis de rédiger une première version."
+  },
+  {
+   "en": "The campaign exceeded our expectations by some margin.",
+   "fr": "La campagne a dépassé nos attentes d'une bonne marge."
+  },
+  {
+   "en": "Sales were up eight per cent year on year.",
+   "fr": "Les ventes ont progressé de huit pour cent sur un an."
+  },
+  {
+   "en": "The dip in the third quarter was largely seasonal.",
+   "fr": "Le recul du troisième trimestre était largement saisonnier."
+  },
+  {
+   "en": "These figures should be treated with caution.",
+   "fr": "Ces chiffres sont à prendre avec prudence."
+  },
+  {
+   "en": "The data does not support that conclusion.",
+   "fr": "Les données n'étayent pas cette conclusion."
+  },
+  {
+   "en": "We are seeing strong momentum in Asia.",
+   "fr": "Nous observons une forte dynamique en Asie."
+  },
+  {
+   "en": "Footfall has not recovered to pre-pandemic levels.",
+   "fr": "La fréquentation n'est pas revenue à son niveau d'avant la pandémie."
+  },
+  {
+   "en": "Our entry-level line is cannibalising the core range.",
+   "fr": "Notre gamme d'appel cannibalise la gamme principale."
+  },
+  {
+   "en": "The margin on that product is wafer thin.",
+   "fr": "La marge sur ce produit est infime."
+  },
+  {
+   "en": "We have earmarked a budget for influencer partnerships.",
+   "fr": "Nous avons réservé un budget pour les partenariats d'influence."
+  },
+  {
+   "en": "The brief is deliberately open at this stage.",
+   "fr": "Le brief est volontairement ouvert à ce stade."
+  },
+  {
+   "en": "The creative work did not quite land.",
+   "fr": "Le travail créatif n'a pas tout à fait fonctionné."
+  },
+  {
+   "en": "That tagline feels dated to me.",
+   "fr": "Cette accroche me paraît datée."
+  },
+  {
+   "en": "The packaging needs to convey craftsmanship.",
+   "fr": "Le packaging doit évoquer le savoir-faire."
+  },
+  {
+   "en": "We are targeting an older, more affluent customer.",
+   "fr": "Nous visons une clientèle plus âgée et plus aisée."
+  },
+  {
+   "en": "The scent opens with citrus and dries down to amber.",
+   "fr": "Le parfum s'ouvre sur des agrumes et évolue vers l'ambre."
+  },
+  {
+   "en": "This fragrance has remarkable longevity.",
+   "fr": "Ce parfum tient remarquablement bien."
+  },
+  {
+   "en": "The sillage is discreet, which suits the brief.",
+   "fr": "Le sillage est discret, ce qui correspond au brief."
+  },
+  {
+   "en": "We have reformulated the serum to improve absorption.",
+   "fr": "Nous avons reformulé le sérum pour améliorer la pénétration."
+  },
+  {
+   "en": "The shade range is far too narrow.",
+   "fr": "La gamme de teintes est beaucoup trop étroite."
+  },
+  {
+   "en": "Consumers are increasingly wary of unproven claims.",
+   "fr": "Les consommateurs se méfient de plus en plus des allégations non prouvées."
+  },
+  {
+   "en": "Refillable packaging is no longer a differentiator.",
+   "fr": "L'emballage rechargeable n'est plus un facteur de différenciation."
+  },
+  {
+   "en": "We cannot claim that without clinical evidence.",
+   "fr": "Nous ne pouvons pas l'affirmer sans preuves cliniques."
+  },
+  {
+   "en": "The counter staff need better product training.",
+   "fr": "Le personnel du comptoir a besoin d'une meilleure formation produit."
+  },
+  {
+   "en": "Our flagship is underperforming against plan.",
+   "fr": "Notre magasin amiral est en deçà des objectifs."
+  },
+  {
+   "en": "I take your point, but the timing worries me.",
+   "fr": "J'entends votre argument, mais le calendrier m'inquiète."
+  },
+  {
+   "en": "That is one way of looking at it.",
+   "fr": "C'est une façon de voir les choses."
+  },
+  {
+   "en": "I am not convinced the evidence is there yet.",
+   "fr": "Je ne suis pas convaincue que les preuves soient là."
+  },
+  {
+   "en": "Let us park that and come back to it.",
+   "fr": "Mettons cela de côté et revenons-y plus tard."
+  },
+  {
+   "en": "Could you walk me through your reasoning?",
+   "fr": "Pourriez-vous m'expliquer votre raisonnement ?"
+  },
+  {
+   "en": "I would like to push back on that slightly.",
+   "fr": "Je voudrais nuancer ce point."
+  },
+  {
+   "en": "We are broadly aligned, with one reservation.",
+   "fr": "Nous sommes globalement d'accord, avec une réserve."
+  },
+  {
+   "en": "Shall we take this offline?",
+   "fr": "Pouvons-nous en discuter séparément ?"
+  },
+  {
+   "en": "To be perfectly frank, the deadline is unrealistic.",
+   "fr": "Pour être tout à fait franche, l'échéance est irréaliste."
+  },
+  {
+   "en": "I am happy to be proved wrong.",
+   "fr": "Je ne demande qu'à me tromper."
+  },
+  {
+   "en": "Had we known earlier, we would have acted differently.",
+   "fr": "Si nous l'avions su plus tôt, nous aurions agi autrement."
+  },
+  {
+   "en": "It is not so much the cost as the timing.",
+   "fr": "Ce n'est pas tant le coût que le calendrier."
+  },
+  {
+   "en": "The sooner we decide, the better placed we will be.",
+   "fr": "Plus tôt nous déciderons, mieux nous serons placés."
+  },
+  {
+   "en": "Were it up to me, I would delay the launch.",
+   "fr": "S'il ne tenait qu'à moi, je retarderais le lancement."
+  },
+  {
+   "en": "Little did we know how fast the market would shift.",
+   "fr": "Nous étions loin d'imaginer la rapidité du basculement du marché."
+  },
+  {
+   "en": "Not only did it sell out, it also drove footfall.",
+   "fr": "Non seulement c'était en rupture, mais cela a aussi amené du monde."
+  },
+  {
+   "en": "What matters most is consistency across markets.",
+   "fr": "Ce qui compte le plus, c'est la cohérence entre les marchés."
+  },
+  {
+   "en": "There is little point in launching before September.",
+   "fr": "Il ne sert pas à grand-chose de lancer avant septembre."
+  },
+  {
+   "en": "It remains to be seen whether the trend holds.",
+   "fr": "Reste à savoir si la tendance se confirme."
+  },
+  {
+   "en": "I would go so far as to call it a turning point.",
+   "fr": "J'irais jusqu'à parler d'un tournant."
+  }
+ ],
+ "dxcorr": [
+  {
+   "w": "I work here since three years.",
+   "en": "I have worked here for three years.",
+   "fr": "Durée qui dure encore : present perfect + « for ». « Since » veut un point de départ.",
+   "lines": [
+    {
+     "en": "I have worked here for three years.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am living in Monaco since 2015.",
+   "en": "I have been living in Monaco since 2015.",
+   "fr": "« Since » + date demande le present perfect, pas le présent.",
+   "lines": [
+    {
+     "en": "I have been living in Monaco since 2015.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Yesterday I have sent the brief.",
+   "en": "Yesterday I sent the brief.",
+   "fr": "Un moment passé précisé exclut le present perfect : prétérit simple.",
+   "lines": [
+    {
+     "en": "Yesterday I sent the brief.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I know her since the launch.",
+   "en": "I have known her since the launch.",
+   "fr": "« Know » suit la même règle : present perfect pour un état qui dure.",
+   "lines": [
+    {
+     "en": "I have known her since the launch.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "When I will arrive, I will call you.",
+   "en": "When I arrive, I will call you.",
+   "fr": "Après « when », « as soon as », « until » : présent, jamais « will ».",
+   "lines": [
+    {
+     "en": "When I arrive, I will call you.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am working here for five years now.",
+   "en": "I have been working here for five years now.",
+   "fr": "Present perfect continu pour une activité commencée dans le passé et toujours en cours.",
+   "lines": [
+    {
+     "en": "I have been working here for five years now.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It is the first time I see this formula.",
+   "en": "It is the first time I have seen this formula.",
+   "fr": "« It is the first time » entraîne le present perfect.",
+   "lines": [
+    {
+     "en": "It is the first time I have seen this formula.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I did not finished the report.",
+   "en": "I did not finish the report.",
+   "fr": "Après l'auxiliaire « did », la base verbale.",
+   "lines": [
+    {
+     "en": "I did not finish the report.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She is working at the counter since this morning.",
+   "en": "She has been working at the counter since this morning.",
+   "fr": "Même règle avec « since » : present perfect continu.",
+   "lines": [
+    {
+     "en": "She has been working at the counter since this morning.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We are waiting the results.",
+   "en": "We are waiting for the results.",
+   "fr": "« To wait » exige « for » devant son complément.",
+   "lines": [
+    {
+     "en": "We are waiting for the results.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I need an information.",
+   "en": "I need some information.",
+   "fr": "« Information » est indénombrable : ni article indéfini, ni pluriel.",
+   "lines": [
+    {
+     "en": "I need some information.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "He gave me some advices.",
+   "en": "He gave me some advice.",
+   "fr": "« Advice » est indénombrable. Pour compter : « a piece of advice ».",
+   "lines": [
+    {
+     "en": "He gave me some advice.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The researches show a clear trend.",
+   "en": "The research shows a clear trend.",
+   "fr": "« Research » est indénombrable et entraîne un verbe au singulier.",
+   "lines": [
+    {
+     "en": "The research shows a clear trend.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We have a good news.",
+   "en": "We have good news.",
+   "fr": "« News » est indénombrable malgré son « s » final.",
+   "lines": [
+    {
+     "en": "We have good news.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The furnitures arrive on Monday.",
+   "en": "The furniture arrives on Monday.",
+   "fr": "« Furniture » est indénombrable.",
+   "lines": [
+    {
+     "en": "The furniture arrives on Monday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I have many works to finish.",
+   "en": "I have a lot of work to finish.",
+   "fr": "« Work » au sens de travail est indénombrable.",
+   "lines": [
+    {
+     "en": "I have a lot of work to finish.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The life is expensive here.",
+   "en": "Life is expensive here.",
+   "fr": "Pas d'article devant un nom pris au sens général.",
+   "lines": [
+    {
+     "en": "Life is expensive here.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I like the luxury brands.",
+   "en": "I like luxury brands.",
+   "fr": "Généralité : pas d'article défini.",
+   "lines": [
+    {
+     "en": "I like luxury brands.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She is good marketing consultant.",
+   "en": "She is a good marketing consultant.",
+   "fr": "Devant un métier au singulier, l'article indéfini est obligatoire.",
+   "lines": [
+    {
+     "en": "She is a good marketing consultant.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "He is a engineer.",
+   "en": "He is an engineer.",
+   "fr": "Devant une voyelle, « an » et non « a ».",
+   "lines": [
+    {
+     "en": "He is an engineer.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We discussed about the budget.",
+   "en": "We discussed the budget.",
+   "fr": "« To discuss » est transitif direct : pas de « about ».",
+   "lines": [
+    {
+     "en": "We discussed the budget.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I will explain you the process.",
+   "en": "I will explain the process to you.",
+   "fr": "« Explain » n'accepte pas deux compléments directs : « explain something to someone ».",
+   "lines": [
+    {
+     "en": "I will explain the process to you.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am agree with you.",
+   "en": "I agree with you.",
+   "fr": "« Agree » est un verbe : pas de « be ».",
+   "lines": [
+    {
+     "en": "I agree with you.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am interesting in this project.",
+   "en": "I am interested in this project.",
+   "fr": "« Interesting » qualifie la chose, « interested » la personne.",
+   "lines": [
+    {
+     "en": "I am interested in this project.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Actually, we launched it in 2019.",
+   "en": "Currently, we are launching it.",
+   "fr": "« Actually » signifie « en fait ». Pour « actuellement », dire « currently ».",
+   "lines": [
+    {
+     "en": "Currently, we are launching it.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I will assist to the meeting.",
+   "en": "I will attend the meeting.",
+   "fr": "« Assist » veut dire aider. Assister à une réunion : « attend ».",
+   "lines": [
+    {
+     "en": "I will attend the meeting.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The conference was very interesting, I assisted it.",
+   "en": "The conference was very interesting; I attended it.",
+   "fr": "Même faux ami : « attend » pour assister à.",
+   "lines": [
+    {
+     "en": "The conference was very interesting; I attended it.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We must control the figures before Friday.",
+   "en": "We must check the figures before Friday.",
+   "fr": "« Control » veut dire maîtriser. Vérifier : « check ».",
+   "lines": [
+    {
+     "en": "We must check the figures before Friday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She is very sensible to criticism.",
+   "en": "She is very sensitive to criticism.",
+   "fr": "« Sensible » veut dire sensé. Sensible : « sensitive ».",
+   "lines": [
+    {
+     "en": "She is very sensitive to criticism.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I propose you to meet on Tuesday.",
+   "en": "I suggest meeting on Tuesday.",
+   "fr": "« Propose someone to do » n'existe pas. « Suggest » + gérondif.",
+   "lines": [
+    {
+     "en": "I suggest meeting on Tuesday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "This product has a big success.",
+   "en": "This product is a great success.",
+   "fr": "On ne dit pas « have a success » : « be a success » ou « be very successful ».",
+   "lines": [
+    {
+     "en": "This product is a great success.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We have planned a reunion with the agency.",
+   "en": "We have scheduled a meeting with the agency.",
+   "fr": "« Reunion » est une retrouvaille. Une réunion de travail : « meeting ».",
+   "lines": [
+    {
+     "en": "We have scheduled a meeting with the agency.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The delay is too short.",
+   "en": "The deadline is too tight.",
+   "fr": "« Delay » veut dire retard. Un délai : « deadline » ou « timeframe ».",
+   "lines": [
+    {
+     "en": "The deadline is too tight.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I will resume the main points.",
+   "en": "I will summarise the main points.",
+   "fr": "« Resume » veut dire reprendre. Résumer : « summarise ».",
+   "lines": [
+    {
+     "en": "I will summarise the main points.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Our society employs four hundred people.",
+   "en": "Our company employs four hundred people.",
+   "fr": "« Society » désigne la société au sens social. Une entreprise : « company ».",
+   "lines": [
+    {
+     "en": "Our company employs four hundred people.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "He is responsible of the Asian market.",
+   "en": "He is responsible for the Asian market.",
+   "fr": "« Responsible » se construit avec « for ».",
+   "lines": [
+    {
+     "en": "He is responsible for the Asian market.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am confident in the results.",
+   "en": "I am confident about the results.",
+   "fr": "« Confident » se construit avec « about » ou « of », pas « in ».",
+   "lines": [
+    {
+     "en": "I am confident about the results.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We are in charge of launch the campaign.",
+   "en": "We are in charge of launching the campaign.",
+   "fr": "Après une préposition, le gérondif.",
+   "lines": [
+    {
+     "en": "We are in charge of launching the campaign.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I look forward to meet you.",
+   "en": "I look forward to meeting you.",
+   "fr": "Ici « to » est une préposition : gérondif obligatoire.",
+   "lines": [
+    {
+     "en": "I look forward to meeting you.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am used to work late.",
+   "en": "I am used to working late.",
+   "fr": "« Be used to » + gérondif. À ne pas confondre avec « used to work », qui situe dans le passé.",
+   "lines": [
+    {
+     "en": "I am used to working late.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We avoided to mention the price.",
+   "en": "We avoided mentioning the price.",
+   "fr": "« Avoid » est suivi du gérondif.",
+   "lines": [
+    {
+     "en": "We avoided mentioning the price.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She suggested to postpone the launch.",
+   "en": "She suggested postponing the launch.",
+   "fr": "« Suggest » est suivi du gérondif.",
+   "lines": [
+    {
+     "en": "She suggested postponing the launch.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am considering to change supplier.",
+   "en": "I am considering changing supplier.",
+   "fr": "« Consider » est suivi du gérondif.",
+   "lines": [
+    {
+     "en": "I am considering changing supplier.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We decided postponing the meeting.",
+   "en": "We decided to postpone the meeting.",
+   "fr": "« Decide » appelle l'infinitif, lui.",
+   "lines": [
+    {
+     "en": "We decided to postpone the meeting.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "He refused giving us the figures.",
+   "en": "He refused to give us the figures.",
+   "fr": "« Refuse » appelle l'infinitif.",
+   "lines": [
+    {
+     "en": "He refused to give us the figures.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I would like meeting the team.",
+   "en": "I would like to meet the team.",
+   "fr": "« Would like » appelle l'infinitif.",
+   "lines": [
+    {
+     "en": "I would like to meet the team.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I know what is the problem.",
+   "en": "I know what the problem is.",
+   "fr": "Dans une subordonnée, on revient à l'ordre sujet-verbe.",
+   "lines": [
+    {
+     "en": "I know what the problem is.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Can you tell me where is the showroom?",
+   "en": "Can you tell me where the showroom is?",
+   "fr": "Question indirecte : pas d'inversion.",
+   "lines": [
+    {
+     "en": "Can you tell me where the showroom is?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Always she arrives late.",
+   "en": "She is always late.",
+   "fr": "L'adverbe de fréquence se place après « be » et avant un verbe ordinaire.",
+   "lines": [
+    {
+     "en": "She is always late.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I like very much this fragrance.",
+   "en": "I like this fragrance very much.",
+   "fr": "« Very much » ne se glisse pas entre le verbe et son complément.",
+   "lines": [
+    {
+     "en": "I like this fragrance very much.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We have enough of time.",
+   "en": "We have enough time.",
+   "fr": "« Enough » précède le nom, sans « of ».",
+   "lines": [
+    {
+     "en": "We have enough time.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It depends of the market.",
+   "en": "It depends on the market.",
+   "fr": "« Depend » se construit avec « on ».",
+   "lines": [
+    {
+     "en": "It depends on the market.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She asked me what did I want to do.",
+   "en": "She asked me what I wanted to do.",
+   "fr": "Discours indirect : pas d'inversion et concordance des temps.",
+   "lines": [
+    {
+     "en": "She asked me what I wanted to do.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "How long time will it take?",
+   "en": "How long will it take?",
+   "fr": "« How long » suffit : pas de « time ».",
+   "lines": [
+    {
+     "en": "How long will it take?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "There is less people than last year.",
+   "en": "There are fewer people than last year.",
+   "fr": "« Fewer » pour le dénombrable, « less » pour l'indénombrable.",
+   "lines": [
+    {
+     "en": "There are fewer people than last year.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The most of our clients are European.",
+   "en": "Most of our clients are European.",
+   "fr": "« Most of » ne prend pas d'article.",
+   "lines": [
+    {
+     "en": "Most of our clients are European.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It is more cheap than the competitor.",
+   "en": "It is cheaper than the competitor.",
+   "fr": "Adjectif court : comparatif en « -er ».",
+   "lines": [
+    {
+     "en": "It is cheaper than the competitor.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "This is the more expensive option.",
+   "en": "This is the most expensive option.",
+   "fr": "Superlatif, pas comparatif.",
+   "lines": [
+    {
+     "en": "This is the most expensive option.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She earns twice more than me.",
+   "en": "She earns twice as much as I do.",
+   "fr": "La structure du multiple est « twice as much as ».",
+   "lines": [
+    {
+     "en": "She earns twice as much as I do.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I have the same opinion than you.",
+   "en": "I have the same opinion as you.",
+   "fr": "« The same as », jamais « than ».",
+   "lines": [
+    {
+     "en": "I have the same opinion as you.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We are five in the team.",
+   "en": "There are five of us in the team.",
+   "fr": "Le calque de « nous sommes cinq » ne passe pas.",
+   "lines": [
+    {
+     "en": "There are five of us in the team.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Everybody have received the brief.",
+   "en": "Everybody has received the brief.",
+   "fr": "« Everybody » est grammaticalement singulier.",
+   "lines": [
+    {
+     "en": "Everybody has received the brief.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The staff is very motivated, they work hard.",
+   "en": "The staff are very motivated; they work hard.",
+   "fr": "En anglais britannique, « staff » prend souvent le pluriel quand on pense aux personnes.",
+   "lines": [
+    {
+     "en": "The staff are very motivated; they work hard.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Informations about the launch will follow.",
+   "en": "Information about the launch will follow.",
+   "fr": "Toujours au singulier.",
+   "lines": [
+    {
+     "en": "Information about the launch will follow.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I did a mistake in the figures.",
+   "en": "I made a mistake in the figures.",
+   "fr": "On « fait » une erreur avec « make », pas « do ».",
+   "lines": [
+    {
+     "en": "I made a mistake in the figures.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Can you make me a favour?",
+   "en": "Can you do me a favour?",
+   "fr": "Mais un service se rend avec « do ».",
+   "lines": [
+    {
+     "en": "Can you do me a favour?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I have 35 years old.",
+   "en": "I am 35.",
+   "fr": "L'âge se dit avec « be ».",
+   "lines": [
+    {
+     "en": "I am 35.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It is depending on the budget.",
+   "en": "It depends on the budget.",
+   "fr": "« Depend » ne se met pas à la forme progressive.",
+   "lines": [
+    {
+     "en": "It depends on the budget.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am not agree with this approach.",
+   "en": "I do not agree with this approach.",
+   "fr": "Verbe ordinaire : négation avec « do ».",
+   "lines": [
+    {
+     "en": "I do not agree with this approach.",
+     "v": "gb"
+    }
+   ]
+  }
+ ],
+ "dxmot": [
+  {
+   "q": "The ___ opens with bergamot and dries down to vetiver.",
+   "o": [
+    "fragrance",
+    "smell",
+    "odour",
+    "perfume"
+   ],
+   "a": 0,
+   "en": "The fragrance opens with bergamot and dries down to vetiver.",
+   "fr": "« Fragrance » est le terme professionnel. « Smell » est neutre et familier, « odour » plutôt négatif.",
+   "lines": [
+    {
+     "en": "The fragrance opens with bergamot and dries down to vetiver.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "There is a faint ___ of smoke in the room.",
+   "o": [
+    "smell",
+    "fragrance",
+    "scent",
+    "aroma"
+   ],
+   "a": 0,
+   "en": "There is a faint smell of smoke in the room.",
+   "fr": "Pour une odeur quelconque et non flatteuse, « smell » est le mot courant.",
+   "lines": [
+    {
+     "en": "There is a faint smell of smoke in the room.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The ___ of freshly cut grass is unmistakable.",
+   "o": [
+    "scent",
+    "odour",
+    "stink",
+    "perfume"
+   ],
+   "a": 0,
+   "en": "The scent of freshly cut grass is unmistakable.",
+   "fr": "« Scent » convient aux senteurs naturelles et agréables.",
+   "lines": [
+    {
+     "en": "The scent of freshly cut grass is unmistakable.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We will ___ the new collection in Milan.",
+   "o": [
+    "unveil",
+    "discover",
+    "reveal to",
+    "uncover"
+   ],
+   "a": 0,
+   "en": "We will unveil the new collection in Milan.",
+   "fr": "« Unveil » est le verbe consacré pour une présentation officielle.",
+   "lines": [
+    {
+     "en": "We will unveil the new collection in Milan.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The campaign will ___ across Europe in March.",
+   "o": [
+    "roll out",
+    "roll up",
+    "unroll",
+    "roll over"
+   ],
+   "a": 0,
+   "en": "The campaign will roll out across Europe in March.",
+   "fr": "« Roll out » : déployer progressivement sur plusieurs marchés.",
+   "lines": [
+    {
+     "en": "The campaign will roll out across Europe in March.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Our ___ customer is between 35 and 50.",
+   "o": [
+    "target",
+    "targeted",
+    "objective",
+    "goal"
+   ],
+   "a": 0,
+   "en": "Our target customer is between 35 and 50.",
+   "fr": "« Target » fonctionne ici comme adjectif : « target customer », « target market ».",
+   "lines": [
+    {
+     "en": "Our target customer is between 35 and 50.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The brand occupies the ___ segment of the market.",
+   "o": [
+    "premium",
+    "expensive",
+    "luxurious",
+    "costly"
+   ],
+   "a": 0,
+   "en": "The brand occupies the premium segment of the market.",
+   "fr": "« Premium » qualifie un positionnement ; « expensive » ne parle que du prix.",
+   "lines": [
+    {
+     "en": "The brand occupies the premium segment of the market.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "These two ranges are too close; we risk ___ the brand.",
+   "o": [
+    "diluting",
+    "weakening",
+    "dissolving",
+    "melting"
+   ],
+   "a": 0,
+   "en": "These two ranges are too close; we risk diluting the brand.",
+   "fr": "« Dilute a brand » est la collocation consacrée.",
+   "lines": [
+    {
+     "en": "These two ranges are too close; we risk diluting the brand.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Sales ___ sharply in the fourth quarter.",
+   "o": [
+    "rose",
+    "raised",
+    "arose",
+    "aroused"
+   ],
+   "a": 0,
+   "en": "Sales rose sharply in the fourth quarter.",
+   "fr": "« Rise » est intransitif : les ventes montent toutes seules. « Raise » demande un complément.",
+   "lines": [
+    {
+     "en": "Sales rose sharply in the fourth quarter.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We need to ___ prices by three per cent.",
+   "o": [
+    "raise",
+    "rise",
+    "arise",
+    "lift up"
+   ],
+   "a": 0,
+   "en": "We need to raise prices by three per cent.",
+   "fr": "Ici il y a un complément d'objet : « raise ».",
+   "lines": [
+    {
+     "en": "We need to raise prices by three per cent.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The figures ___ a clear seasonal pattern.",
+   "o": [
+    "reveal",
+    "reveal to",
+    "discover",
+    "disclose to"
+   ],
+   "a": 0,
+   "en": "The figures reveal a clear seasonal pattern.",
+   "fr": "« Reveal » est transitif direct.",
+   "lines": [
+    {
+     "en": "The figures reveal a clear seasonal pattern.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "I ___ that we postpone the launch.",
+   "o": [
+    "suggest",
+    "propose you",
+    "advise you to",
+    "recommend you"
+   ],
+   "a": 0,
+   "en": "I suggest that we postpone the launch.",
+   "fr": "« Suggest that » + proposition, ou « suggest » + gérondif.",
+   "lines": [
+    {
+     "en": "I suggest that we postpone the launch.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Could you ___ the main findings in two slides?",
+   "o": [
+    "summarise",
+    "resume",
+    "sum",
+    "abstract"
+   ],
+   "a": 0,
+   "en": "Could you summarise the main findings in two slides?",
+   "fr": "« Resume » est un faux ami : il veut dire reprendre.",
+   "lines": [
+    {
+     "en": "Could you summarise the main findings in two slides?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The results ___ our initial hypothesis.",
+   "o": [
+    "bear out",
+    "bear",
+    "carry out",
+    "hold out"
+   ],
+   "a": 0,
+   "en": "The results bear out our initial hypothesis.",
+   "fr": "« Bear out » : confirmer, corroborer.",
+   "lines": [
+    {
+     "en": "The results bear out our initial hypothesis.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We cannot ___ that claim without clinical data.",
+   "o": [
+    "substantiate",
+    "prove to",
+    "justify of",
+    "argument"
+   ],
+   "a": 0,
+   "en": "We cannot substantiate that claim without clinical data.",
+   "fr": "« Substantiate » : étayer par des preuves.",
+   "lines": [
+    {
+     "en": "We cannot substantiate that claim without clinical data.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The supplier failed to ___ the agreed deadline.",
+   "o": [
+    "meet",
+    "respect",
+    "hold",
+    "keep up"
+   ],
+   "a": 0,
+   "en": "The supplier failed to meet the agreed deadline.",
+   "fr": "« Meet a deadline » est la collocation. « Respect a deadline » est un calque.",
+   "lines": [
+    {
+     "en": "The supplier failed to meet the agreed deadline.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Her remit ___ both digital and retail.",
+   "o": [
+    "covers",
+    "recovers",
+    "englobes",
+    "comprehends"
+   ],
+   "a": 0,
+   "en": "Her remit covers both digital and retail.",
+   "fr": "« Cover » au sens de recouvrir un périmètre.",
+   "lines": [
+    {
+     "en": "Her remit covers both digital and retail.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "That decision ___ on next week's figures.",
+   "o": [
+    "hinges",
+    "hangs",
+    "depends of",
+    "relies"
+   ],
+   "a": 0,
+   "en": "That decision hinges on next week's figures.",
+   "fr": "« Hinge on » : dépendre entièrement de.",
+   "lines": [
+    {
+     "en": "That decision hinges on next week's figures.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The launch was postponed ___ supply problems.",
+   "o": [
+    "owing to",
+    "due of",
+    "because",
+    "thanks to"
+   ],
+   "a": 0,
+   "en": "The launch was postponed owing to supply problems.",
+   "fr": "« Owing to » et « due to » pour une cause ; « thanks to » suppose un effet heureux.",
+   "lines": [
+    {
+     "en": "The launch was postponed owing to supply problems.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ the delay, the campaign performed well.",
+   "o": [
+    "Despite",
+    "Despite of",
+    "Although",
+    "In spite"
+   ],
+   "a": 0,
+   "en": "Despite the delay, the campaign performed well.",
+   "fr": "« Despite » se construit sans « of » et devant un nom.",
+   "lines": [
+    {
+     "en": "Despite the delay, the campaign performed well.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ the launch was delayed, the campaign performed well.",
+   "o": [
+    "Although",
+    "Despite",
+    "In spite of",
+    "Even"
+   ],
+   "a": 0,
+   "en": "Although the launch was delayed, the campaign performed well.",
+   "fr": "Devant une proposition complète, il faut « although » ou « even though ».",
+   "lines": [
+    {
+     "en": "Although the launch was delayed, the campaign performed well.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The brief is ___ vague at this stage.",
+   "o": [
+    "deliberately",
+    "deliberatly",
+    "voluntarily",
+    "willingly"
+   ],
+   "a": 0,
+   "en": "The brief is deliberately vague at this stage.",
+   "fr": "« Voluntarily » veut dire de son plein gré, ce n'est pas le sens visé.",
+   "lines": [
+    {
+     "en": "The brief is deliberately vague at this stage.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Footfall has ___ since the refurbishment.",
+   "o": [
+    "picked up",
+    "picked",
+    "raised",
+    "lifted"
+   ],
+   "a": 0,
+   "en": "Footfall has picked up since the refurbishment.",
+   "fr": "« Pick up » : reprendre, repartir à la hausse.",
+   "lines": [
+    {
+     "en": "Footfall has picked up since the refurbishment.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We need to ___ costs without touching quality.",
+   "o": [
+    "cut",
+    "reduce of",
+    "diminish",
+    "lower down"
+   ],
+   "a": 0,
+   "en": "We need to cut costs without touching quality.",
+   "fr": "« Cut costs » est la collocation usuelle.",
+   "lines": [
+    {
+     "en": "We need to cut costs without touching quality.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The texture ___ quickly and leaves no residue.",
+   "o": [
+    "absorbs",
+    "is absorbing",
+    "absorbes",
+    "penetrates in"
+   ],
+   "a": 0,
+   "en": "The texture absorbs quickly and leaves no residue.",
+   "fr": "Emploi intransitif courant en cosmétique.",
+   "lines": [
+    {
+     "en": "The texture absorbs quickly and leaves no residue.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "This serum is ___ for sensitive skin.",
+   "o": [
+    "suitable",
+    "convenient",
+    "adapted",
+    "proper"
+   ],
+   "a": 0,
+   "en": "This serum is suitable for sensitive skin.",
+   "fr": "« Convenient » veut dire pratique ; « adapted » suppose une modification.",
+   "lines": [
+    {
+     "en": "This serum is suitable for sensitive skin.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The shade range is far too ___.",
+   "o": [
+    "narrow",
+    "tight",
+    "thin",
+    "reduced"
+   ],
+   "a": 0,
+   "en": "The shade range is far too narrow.",
+   "fr": "« Narrow » pour une gamme peu étendue.",
+   "lines": [
+    {
+     "en": "The shade range is far too narrow.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Consumers are increasingly ___ of unproven claims.",
+   "o": [
+    "wary",
+    "aware",
+    "weary",
+    "careful"
+   ],
+   "a": 0,
+   "en": "Consumers are increasingly wary of unproven claims.",
+   "fr": "« Wary » : méfiant. « Weary » veut dire las, « aware » conscient.",
+   "lines": [
+    {
+     "en": "Consumers are increasingly wary of unproven claims.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The packaging must ___ craftsmanship.",
+   "o": [
+    "convey",
+    "transmit",
+    "carry out",
+    "translate"
+   ],
+   "a": 0,
+   "en": "The packaging must convey craftsmanship.",
+   "fr": "« Convey » pour transmettre une impression.",
+   "lines": [
+    {
+     "en": "The packaging must convey craftsmanship.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We have ___ a budget for influencer work.",
+   "o": [
+    "earmarked",
+    "marked",
+    "booked",
+    "reserved to"
+   ],
+   "a": 0,
+   "en": "We have earmarked a budget for influencer work.",
+   "fr": "« Earmark » : affecter des fonds à un usage précis.",
+   "lines": [
+    {
+     "en": "We have earmarked a budget for influencer work.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "His presentation ___ the strategy very clearly.",
+   "o": [
+    "set out",
+    "set up",
+    "set off",
+    "set aside"
+   ],
+   "a": 0,
+   "en": "His presentation set out the strategy very clearly.",
+   "fr": "« Set out » : exposer, présenter.",
+   "lines": [
+    {
+     "en": "His presentation set out the strategy very clearly.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "Let us ___ the figures before we circulate them.",
+   "o": [
+    "double-check",
+    "recheck to",
+    "control",
+    "verify of"
+   ],
+   "a": 0,
+   "en": "Let us double-check the figures before we circulate them.",
+   "fr": "« Control » reste un faux ami ici.",
+   "lines": [
+    {
+     "en": "Let us double-check the figures before we circulate them.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The agency ___ a survey of two thousand consumers.",
+   "o": [
+    "carried out",
+    "made",
+    "did out",
+    "realised"
+   ],
+   "a": 0,
+   "en": "The agency carried out a survey of two thousand consumers.",
+   "fr": "« Carry out a survey » ; « realise » est un faux ami.",
+   "lines": [
+    {
+     "en": "The agency carried out a survey of two thousand consumers.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "That argument does not ___ scrutiny.",
+   "o": [
+    "stand up to",
+    "stand",
+    "resist to",
+    "hold on"
+   ],
+   "a": 0,
+   "en": "That argument does not stand up to scrutiny.",
+   "fr": "« Stand up to scrutiny » : résister à un examen attentif.",
+   "lines": [
+    {
+     "en": "That argument does not stand up to scrutiny.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The two sets of figures do not ___.",
+   "o": [
+    "tally",
+    "correspond to",
+    "match with",
+    "agree to"
+   ],
+   "a": 0,
+   "en": "The two sets of figures do not tally.",
+   "fr": "« Tally » : concorder, s'accorder.",
+   "lines": [
+    {
+     "en": "The two sets of figures do not tally.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "She was ___ to commit before seeing the data.",
+   "o": [
+    "reluctant",
+    "reticent of",
+    "unwilling of",
+    "hesitant to be"
+   ],
+   "a": 0,
+   "en": "She was reluctant to commit before seeing the data.",
+   "fr": "« Reluctant to » + infinitif.",
+   "lines": [
+    {
+     "en": "She was reluctant to commit before seeing the data.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "We will need to ___ the risk somehow.",
+   "o": [
+    "mitigate",
+    "mitigate to",
+    "diminish of",
+    "soften down"
+   ],
+   "a": 0,
+   "en": "We will need to mitigate the risk somehow.",
+   "fr": "« Mitigate » : atténuer un risque.",
+   "lines": [
+    {
+     "en": "We will need to mitigate the risk somehow.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The new line ___ twelve per cent of turnover.",
+   "o": [
+    "accounts for",
+    "counts for",
+    "represents of",
+    "makes"
+   ],
+   "a": 0,
+   "en": "The new line accounts for twelve per cent of turnover.",
+   "fr": "« Account for » : représenter une part.",
+   "lines": [
+    {
+     "en": "The new line accounts for twelve per cent of turnover.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "I would ___ against launching before September.",
+   "o": [
+    "advise",
+    "advise you",
+    "recommend you",
+    "counsel to"
+   ],
+   "a": 0,
+   "en": "I would advise against launching before September.",
+   "fr": "« Advise against » + gérondif.",
+   "lines": [
+    {
+     "en": "I would advise against launching before September.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "The brand has built a loyal ___ over thirty years.",
+   "o": [
+    "following",
+    "followers",
+    "audience of fans",
+    "clientele of"
+   ],
+   "a": 0,
+   "en": "The brand has built a loyal following over thirty years.",
+   "fr": "« A following » : une clientèle fidèle, un public acquis.",
+   "lines": [
+    {
+     "en": "The brand has built a loyal following over thirty years.",
+     "v": "gb"
+    }
+   ]
+  }
+ ],
+ "dxcoll": [
+  {
+   "q": "___ a campaign",
+   "o": [
+    "launch",
+    "do",
+    "make",
+    "realise"
+   ],
+   "a": 0,
+   "en": "to launch a campaign",
+   "fr": "lancer une campagne",
+   "lines": [
+    {
+     "en": "to launch a campaign",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a deadline",
+   "o": [
+    "meet",
+    "respect",
+    "hold",
+    "pass"
+   ],
+   "a": 0,
+   "en": "to meet a deadline",
+   "fr": "respecter une échéance",
+   "lines": [
+    {
+     "en": "to meet a deadline",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ market share",
+   "o": [
+    "gain",
+    "win",
+    "earn",
+    "take over"
+   ],
+   "a": 0,
+   "en": "to gain market share",
+   "fr": "gagner des parts de marché",
+   "lines": [
+    {
+     "en": "to gain market share",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a decision",
+   "o": [
+    "make",
+    "take",
+    "do",
+    "give"
+   ],
+   "a": 0,
+   "en": "to make a decision",
+   "fr": "prendre une décision",
+   "lines": [
+    {
+     "en": "to make a decision",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a meeting",
+   "o": [
+    "hold",
+    "do",
+    "pass",
+    "realise"
+   ],
+   "a": 0,
+   "en": "to hold a meeting",
+   "fr": "tenir une réunion",
+   "lines": [
+    {
+     "en": "to hold a meeting",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a meeting",
+   "o": [
+    "chair",
+    "preside",
+    "direct",
+    "lead on"
+   ],
+   "a": 0,
+   "en": "to chair a meeting",
+   "fr": "présider une réunion",
+   "lines": [
+    {
+     "en": "to chair a meeting",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a survey",
+   "o": [
+    "carry out",
+    "realise",
+    "pass",
+    "effectuate"
+   ],
+   "a": 0,
+   "en": "to carry out a survey",
+   "fr": "mener une enquête",
+   "lines": [
+    {
+     "en": "to carry out a survey",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ brand awareness",
+   "o": [
+    "raise",
+    "lift",
+    "augment",
+    "grow up"
+   ],
+   "a": 0,
+   "en": "to raise brand awareness",
+   "fr": "accroître la notoriété",
+   "lines": [
+    {
+     "en": "to raise brand awareness",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a target",
+   "o": [
+    "hit",
+    "touch",
+    "reach to",
+    "attain to"
+   ],
+   "a": 0,
+   "en": "to hit a target",
+   "fr": "atteindre un objectif",
+   "lines": [
+    {
+     "en": "to hit a target",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ costs",
+   "o": [
+    "cut",
+    "reduce of",
+    "diminish",
+    "lower down"
+   ],
+   "a": 0,
+   "en": "to cut costs",
+   "fr": "réduire les coûts",
+   "lines": [
+    {
+     "en": "to cut costs",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ an agreement",
+   "o": [
+    "reach",
+    "find",
+    "obtain",
+    "conclude to"
+   ],
+   "a": 0,
+   "en": "to reach an agreement",
+   "fr": "parvenir à un accord",
+   "lines": [
+    {
+     "en": "to reach an agreement",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a contract",
+   "o": [
+    "draw up",
+    "write down",
+    "redact",
+    "edit"
+   ],
+   "a": 0,
+   "en": "to draw up a contract",
+   "fr": "rédiger un contrat",
+   "lines": [
+    {
+     "en": "to draw up a contract",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a risk",
+   "o": [
+    "take",
+    "make",
+    "do",
+    "pass"
+   ],
+   "a": 0,
+   "en": "to take a risk",
+   "fr": "prendre un risque",
+   "lines": [
+    {
+     "en": "to take a risk",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a profit",
+   "o": [
+    "make",
+    "do",
+    "win",
+    "gain of"
+   ],
+   "a": 0,
+   "en": "to make a profit",
+   "fr": "réaliser un bénéfice",
+   "lines": [
+    {
+     "en": "to make a profit",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a loss",
+   "o": [
+    "incur",
+    "make",
+    "take",
+    "suffer of"
+   ],
+   "a": 0,
+   "en": "to incur a loss",
+   "fr": "subir une perte",
+   "lines": [
+    {
+     "en": "to incur a loss",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ attention to detail",
+   "o": [
+    "pay",
+    "make",
+    "give",
+    "bring"
+   ],
+   "a": 0,
+   "en": "to pay attention to detail",
+   "fr": "soigner les détails",
+   "lines": [
+    {
+     "en": "to pay attention to detail",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ an effort",
+   "o": [
+    "make",
+    "do",
+    "pass",
+    "bring"
+   ],
+   "a": 0,
+   "en": "to make an effort",
+   "fr": "faire un effort",
+   "lines": [
+    {
+     "en": "to make an effort",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ research",
+   "o": [
+    "conduct",
+    "make",
+    "do out",
+    "pass"
+   ],
+   "a": 0,
+   "en": "to conduct research",
+   "fr": "mener des recherches",
+   "lines": [
+    {
+     "en": "to conduct research",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a product to market",
+   "o": [
+    "bring",
+    "pass",
+    "put out",
+    "carry"
+   ],
+   "a": 0,
+   "en": "to bring a product to market",
+   "fr": "mettre un produit sur le marché",
+   "lines": [
+    {
+     "en": "to bring a product to market",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a price",
+   "o": [
+    "set",
+    "fix up",
+    "put",
+    "place"
+   ],
+   "a": 0,
+   "en": "to set a price",
+   "fr": "fixer un prix",
+   "lines": [
+    {
+     "en": "to set a price",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a discount",
+   "o": [
+    "offer",
+    "make",
+    "do",
+    "give out"
+   ],
+   "a": 0,
+   "en": "to offer a discount",
+   "fr": "proposer une remise",
+   "lines": [
+    {
+     "en": "to offer a discount",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ an invoice",
+   "o": [
+    "issue",
+    "emit",
+    "send out of",
+    "pass"
+   ],
+   "a": 0,
+   "en": "to issue an invoice",
+   "fr": "émettre une facture",
+   "lines": [
+    {
+     "en": "to issue an invoice",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a complaint",
+   "o": [
+    "file",
+    "pass",
+    "put",
+    "deposit"
+   ],
+   "a": 0,
+   "en": "to file a complaint",
+   "fr": "déposer une réclamation",
+   "lines": [
+    {
+     "en": "to file a complaint",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ expectations",
+   "o": [
+    "exceed",
+    "pass",
+    "overtake",
+    "surpass of"
+   ],
+   "a": 0,
+   "en": "to exceed expectations",
+   "fr": "dépasser les attentes",
+   "lines": [
+    {
+     "en": "to exceed expectations",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a promise",
+   "o": [
+    "keep",
+    "hold",
+    "maintain",
+    "respect"
+   ],
+   "a": 0,
+   "en": "to keep a promise",
+   "fr": "tenir une promesse",
+   "lines": [
+    {
+     "en": "to keep a promise",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a record",
+   "o": [
+    "break",
+    "beat down",
+    "pass",
+    "overcome"
+   ],
+   "a": 0,
+   "en": "to break a record",
+   "fr": "battre un record",
+   "lines": [
+    {
+     "en": "to break a record",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ progress",
+   "o": [
+    "make",
+    "do",
+    "pass",
+    "realise"
+   ],
+   "a": 0,
+   "en": "to make progress",
+   "fr": "progresser",
+   "lines": [
+    {
+     "en": "to make progress",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a questionnaire",
+   "o": [
+    "fill in",
+    "fill",
+    "complete of",
+    "write in"
+   ],
+   "a": 0,
+   "en": "to fill in a questionnaire",
+   "fr": "remplir un questionnaire",
+   "lines": [
+    {
+     "en": "to fill in a questionnaire",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a budget",
+   "o": [
+    "allocate",
+    "attribute to",
+    "affect",
+    "destine"
+   ],
+   "a": 0,
+   "en": "to allocate a budget",
+   "fr": "allouer un budget",
+   "lines": [
+    {
+     "en": "to allocate a budget",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ the groundwork",
+   "o": [
+    "lay",
+    "put",
+    "pose",
+    "make"
+   ],
+   "a": 0,
+   "en": "to lay the groundwork",
+   "fr": "préparer le terrain",
+   "lines": [
+    {
+     "en": "to lay the groundwork",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a trend",
+   "o": [
+    "set",
+    "launch",
+    "create of",
+    "give"
+   ],
+   "a": 0,
+   "en": "to set a trend",
+   "fr": "lancer une mode",
+   "lines": [
+    {
+     "en": "to set a trend",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a trend",
+   "o": [
+    "buck",
+    "go against to",
+    "resist",
+    "counter to"
+   ],
+   "a": 0,
+   "en": "to buck a trend",
+   "fr": "aller à contre-courant",
+   "lines": [
+    {
+     "en": "to buck a trend",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ an opportunity",
+   "o": [
+    "seize",
+    "catch",
+    "take over",
+    "grab on"
+   ],
+   "a": 0,
+   "en": "to seize an opportunity",
+   "fr": "saisir une occasion",
+   "lines": [
+    {
+     "en": "to seize an opportunity",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ ground to a competitor",
+   "o": [
+    "lose",
+    "leave",
+    "give out",
+    "abandon to"
+   ],
+   "a": 0,
+   "en": "to lose ground to a competitor",
+   "fr": "perdre du terrain",
+   "lines": [
+    {
+     "en": "to lose ground to a competitor",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a niche",
+   "o": [
+    "carve out",
+    "dig",
+    "cut out of",
+    "open"
+   ],
+   "a": 0,
+   "en": "to carve out a niche",
+   "fr": "se tailler une niche",
+   "lines": [
+    {
+     "en": "to carve out a niche",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a partnership",
+   "o": [
+    "forge",
+    "make up",
+    "build out",
+    "tie"
+   ],
+   "a": 0,
+   "en": "to forge a partnership",
+   "fr": "nouer un partenariat",
+   "lines": [
+    {
+     "en": "to forge a partnership",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ feedback",
+   "o": [
+    "gather",
+    "harvest",
+    "pick up of",
+    "collect of"
+   ],
+   "a": 0,
+   "en": "to gather feedback",
+   "fr": "recueillir des retours",
+   "lines": [
+    {
+     "en": "to gather feedback",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a point",
+   "o": [
+    "make",
+    "do",
+    "put",
+    "bring up of"
+   ],
+   "a": 0,
+   "en": "to make a point",
+   "fr": "faire valoir un argument",
+   "lines": [
+    {
+     "en": "to make a point",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ doubt on a claim",
+   "o": [
+    "cast",
+    "throw",
+    "put",
+    "bring"
+   ],
+   "a": 0,
+   "en": "to cast doubt on a claim",
+   "fr": "jeter le doute sur une affirmation",
+   "lines": [
+    {
+     "en": "to cast doubt on a claim",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a concern",
+   "o": [
+    "voice",
+    "say",
+    "tell",
+    "pronounce"
+   ],
+   "a": 0,
+   "en": "to voice a concern",
+   "fr": "exprimer une inquiétude",
+   "lines": [
+    {
+     "en": "to voice a concern",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ the blame",
+   "o": [
+    "take",
+    "have",
+    "carry",
+    "assume of"
+   ],
+   "a": 0,
+   "en": "to take the blame",
+   "fr": "endosser la responsabilité",
+   "lines": [
+    {
+     "en": "to take the blame",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a habit",
+   "o": [
+    "break",
+    "cut",
+    "stop of",
+    "lose out"
+   ],
+   "a": 0,
+   "en": "to break a habit",
+   "fr": "perdre une habitude",
+   "lines": [
+    {
+     "en": "to break a habit",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ the balance",
+   "o": [
+    "strike",
+    "find",
+    "make",
+    "hold"
+   ],
+   "a": 0,
+   "en": "to strike the balance",
+   "fr": "trouver le juste milieu",
+   "lines": [
+    {
+     "en": "to strike the balance",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ momentum",
+   "o": [
+    "gain",
+    "take",
+    "win of",
+    "catch"
+   ],
+   "a": 0,
+   "en": "to gain momentum",
+   "fr": "prendre de l'élan",
+   "lines": [
+    {
+     "en": "to gain momentum",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "q": "___ a shortfall",
+   "o": [
+    "make up",
+    "fill up",
+    "compensate of",
+    "cover of"
+   ],
+   "a": 0,
+   "en": "to make up a shortfall",
+   "fr": "combler un déficit",
+   "lines": [
+    {
+     "en": "to make up a shortfall",
+     "v": "gb"
+    }
+   ]
+  }
+ ],
+ "dxrefo": [
+  {
+   "w": "I am writing you for to ask an information about the delivery.",
+   "en": "I am writing to ask for some information about the delivery.",
+   "fr": "« Write to someone », « for to » n'existe pas, et « information » est indénombrable.",
+   "lines": [
+    {
+     "en": "I am writing to ask for some information about the delivery.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We have made a reunion yesterday for discuss of the budget.",
+   "en": "We held a meeting yesterday to discuss the budget.",
+   "fr": "« Reunion » est un faux ami, « hold a meeting », et « discuss » est transitif direct.",
+   "lines": [
+    {
+     "en": "We held a meeting yesterday to discuss the budget.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I think that is not possible to finish for Friday.",
+   "en": "I do not think we can finish by Friday.",
+   "fr": "L'anglais préfère nier le verbe d'opinion ; et « by » pour une échéance.",
+   "lines": [
+    {
+     "en": "I do not think we can finish by Friday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The campaign has been a big success, all the world has liked it.",
+   "en": "The campaign was a great success; everyone liked it.",
+   "fr": "« Tout le monde » se dit « everyone », jamais « all the world ».",
+   "lines": [
+    {
+     "en": "The campaign was a great success; everyone liked it.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Since two years the sales are decreasing.",
+   "en": "Sales have been falling for two years.",
+   "fr": "Present perfect continu, « for » + durée, et « sales » sans article.",
+   "lines": [
+    {
+     "en": "Sales have been falling for two years.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It is necessary that you send me the figures before I can decide.",
+   "en": "I need the figures before I can decide.",
+   "fr": "L'anglais professionnel va droit au but ; la tournure impersonnelle alourdit.",
+   "lines": [
+    {
+     "en": "I need the figures before I can decide.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I would be very grateful if you could to send me your answer rapidly.",
+   "en": "I would be grateful if you could reply promptly.",
+   "fr": "Pas de « to » après « could », et « promptly » plutôt que « rapidly ».",
+   "lines": [
+    {
+     "en": "I would be grateful if you could reply promptly.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We must absolutely take a decision before the end of the month.",
+   "en": "We really must decide before the end of the month.",
+   "fr": "« Absolutely » est trop fort ici, et « decide » vaut mieux que « take a decision ».",
+   "lines": [
+    {
+     "en": "We really must decide before the end of the month.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "In my opinion, I think that this strategy is not adapted to our clients.",
+   "en": "I do not think this strategy suits our customers.",
+   "fr": "« In my opinion » et « I think » font double emploi ; « adapted » est un calque.",
+   "lines": [
+    {
+     "en": "I do not think this strategy suits our customers.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The responsible of the marketing will assist to the presentation.",
+   "en": "The head of marketing will attend the presentation.",
+   "fr": "« Responsible » n'est pas un nom, et « assist » veut dire aider.",
+   "lines": [
+    {
+     "en": "The head of marketing will attend the presentation.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Our products are very appreciated by the Asian customers.",
+   "en": "Our products are very popular with Asian customers.",
+   "fr": "« Appreciated » sonne guindé ; et pas d'article devant une généralité.",
+   "lines": [
+    {
+     "en": "Our products are very popular with Asian customers.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I inform you that the meeting is postponed at Tuesday.",
+   "en": "Please note that the meeting has been postponed until Tuesday.",
+   "fr": "« I inform you » est trop sec, et « postpone until », pas « at ».",
+   "lines": [
+    {
+     "en": "Please note that the meeting has been postponed until Tuesday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "This product is destined to a young clientele.",
+   "en": "This product is aimed at a younger customer.",
+   "fr": "« Destined to » et « clientele » sont des calques.",
+   "lines": [
+    {
+     "en": "This product is aimed at a younger customer.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We have no more stock since three weeks.",
+   "en": "We have been out of stock for three weeks.",
+   "fr": "« Out of stock », present perfect continu, « for » + durée.",
+   "lines": [
+    {
+     "en": "We have been out of stock for three weeks.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Can you precise me the delay for the delivery?",
+   "en": "Could you confirm the delivery time?",
+   "fr": "« Precise » n'est pas un verbe, et « delay » veut dire retard.",
+   "lines": [
+    {
+     "en": "Could you confirm the delivery time?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The agency has proposed us three concepts.",
+   "en": "The agency has put forward three concepts.",
+   "fr": "« Propose someone something » ne se dit pas.",
+   "lines": [
+    {
+     "en": "The agency has put forward three concepts.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I am sorry, I did not understand what you mean to say.",
+   "en": "Sorry, I am not sure I follow.",
+   "fr": "Plus naturel et moins lourd à l'oral.",
+   "lines": [
+    {
+     "en": "Sorry, I am not sure I follow.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "It lacks us two weeks to finish the project.",
+   "en": "We need another two weeks to finish the project.",
+   "fr": "Le calque de « il nous manque » ne fonctionne pas.",
+   "lines": [
+    {
+     "en": "We need another two weeks to finish the project.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "All the team is very motivated by this new project.",
+   "en": "The whole team is very excited about this new project.",
+   "fr": "« All the » devient « the whole », et « motivated by » sonne mécanique.",
+   "lines": [
+    {
+     "en": "The whole team is very excited about this new project.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We are waiting your confirmation for to launch the production.",
+   "en": "We are waiting for your confirmation before starting production.",
+   "fr": "« Wait for », pas de « for to », et « production » sans article.",
+   "lines": [
+    {
+     "en": "We are waiting for your confirmation before starting production.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I have assisted to a very interesting conference about the clean beauty.",
+   "en": "I attended a very interesting conference on clean beauty.",
+   "fr": "« Attend », « on » pour un sujet, et pas d'article.",
+   "lines": [
+    {
+     "en": "I attended a very interesting conference on clean beauty.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "Our competitors have a better implantation in Germany.",
+   "en": "Our competitors have a stronger presence in Germany.",
+   "fr": "« Implantation » est un calque.",
+   "lines": [
+    {
+     "en": "Our competitors have a stronger presence in Germany.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "She has a very good level in English.",
+   "en": "Her English is very good.",
+   "fr": "« A good level in English » est un calque du français.",
+   "lines": [
+    {
+     "en": "Her English is very good.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The prices have augmented of five per cent.",
+   "en": "Prices have risen by five per cent.",
+   "fr": "« Augment » est rare et littéraire ; et « by » pour l'écart.",
+   "lines": [
+    {
+     "en": "Prices have risen by five per cent.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I will revert to you as soon as I have more informations.",
+   "en": "I will get back to you as soon as I know more.",
+   "fr": "« Revert » dans ce sens est un anglais d'affaires discutable, et « information » est indénombrable.",
+   "lines": [
+    {
+     "en": "I will get back to you as soon as I know more.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We should maybe to consider another supplier.",
+   "en": "We should perhaps consider another supplier.",
+   "fr": "Pas de « to » après « should », et « perhaps » est plus soutenu que « maybe ».",
+   "lines": [
+    {
+     "en": "We should perhaps consider another supplier.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "This formula is more efficient than the precedent.",
+   "en": "This formula works better than the previous one.",
+   "fr": "« Efficient » parle du rendement ; « precedent » n'est pas un adjectif.",
+   "lines": [
+    {
+     "en": "This formula works better than the previous one.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "I would like that you send me the deck before Thursday.",
+   "en": "I would like you to send me the deck before Thursday.",
+   "fr": "« Would like someone to do something ».",
+   "lines": [
+    {
+     "en": "I would like you to send me the deck before Thursday.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "The launch has been reported to September.",
+   "en": "The launch has been put back to September.",
+   "fr": "« Report » ne veut pas dire reporter dans le temps.",
+   "lines": [
+    {
+     "en": "The launch has been put back to September.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "w": "We dispose of a budget of fifty thousand euros.",
+   "en": "We have a budget of fifty thousand euros.",
+   "fr": "« Dispose of » veut dire se débarrasser de.",
+   "lines": [
+    {
+     "en": "We have a budget of fifty thousand euros.",
+     "v": "gb"
+    }
+   ]
+  }
+ ],
+ "dxtheme": [
+  {
+   "fr": "Nous lancerons la campagne au printemps prochain.",
+   "en": "We will launch the campaign next spring.",
+   "note": "Le futur simple suffit.",
+   "lines": [
+    {
+     "en": "We will launch the campaign next spring.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Les ventes ont augmenté de douze pour cent sur un an.",
+   "en": "Sales were up twelve per cent year on year.",
+   "note": "« Up » + pourcentage, tournure journalistique usuelle.",
+   "lines": [
+    {
+     "en": "Sales were up twelve per cent year on year.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Je vous confirme notre présence à la réunion de jeudi.",
+   "en": "I can confirm that we will be at Thursday's meeting.",
+   "note": "« Confirm that » plutôt qu'un calque nominal.",
+   "lines": [
+    {
+     "en": "I can confirm that we will be at Thursday's meeting.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Pourriez-vous me faire parvenir le brief avant vendredi ?",
+   "en": "Could you send me the brief by Friday?",
+   "note": "« By » pour une échéance.",
+   "lines": [
+    {
+     "en": "Could you send me the brief by Friday?",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Cette fragrance s'adresse à une clientèle plus jeune.",
+   "en": "This fragrance is aimed at a younger customer.",
+   "note": "« Aimed at », et le singulier générique.",
+   "lines": [
+    {
+     "en": "This fragrance is aimed at a younger customer.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Le packaging doit traduire le savoir-faire de la maison.",
+   "en": "The packaging must convey the house's craftsmanship.",
+   "note": "« Convey » pour transmettre une impression.",
+   "lines": [
+    {
+     "en": "The packaging must convey the house's craftsmanship.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Nous avons dû revoir nos prévisions à la baisse.",
+   "en": "We have had to revise our forecasts downwards.",
+   "note": "« Revise downwards ».",
+   "lines": [
+    {
+     "en": "We have had to revise our forecasts downwards.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Il est trop tôt pour tirer des conclusions.",
+   "en": "It is too early to draw any conclusions.",
+   "note": "« Draw conclusions », avec « any » en contexte négatif.",
+   "lines": [
+    {
+     "en": "It is too early to draw any conclusions.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "La concurrence s'est considérablement durcie.",
+   "en": "Competition has become considerably tougher.",
+   "note": "« Competition » est indénombrable.",
+   "lines": [
+    {
+     "en": "Competition has become considerably tougher.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Je ne suis pas convaincue par cette approche.",
+   "en": "I am not convinced by this approach.",
+   "note": "Construction directe.",
+   "lines": [
+    {
+     "en": "I am not convinced by this approach.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Nous attendons toujours la validation du service juridique.",
+   "en": "We are still waiting for sign-off from legal.",
+   "note": "« Wait for », « sign-off », « legal » sans article.",
+   "lines": [
+    {
+     "en": "We are still waiting for sign-off from legal.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Le produit a été retiré de la vente par précaution.",
+   "en": "The product was withdrawn from sale as a precaution.",
+   "note": "« Withdraw from sale ».",
+   "lines": [
+    {
+     "en": "The product was withdrawn from sale as a precaution.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Cela dépendra du budget qui nous sera alloué.",
+   "en": "That will depend on the budget we are given.",
+   "note": "« Depend on », et le passif allégé.",
+   "lines": [
+    {
+     "en": "That will depend on the budget we are given.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Merci de m'avoir signalé cette erreur si rapidement.",
+   "en": "Thank you for flagging this error so quickly.",
+   "note": "« Flag » au sens de signaler.",
+   "lines": [
+    {
+     "en": "Thank you for flagging this error so quickly.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Je me permets de revenir vers vous au sujet de notre échange.",
+   "en": "I am following up on our conversation.",
+   "note": "L'anglais est bien plus direct.",
+   "lines": [
+    {
+     "en": "I am following up on our conversation.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Nous ne pourrons pas tenir ce délai.",
+   "en": "We will not be able to meet that deadline.",
+   "note": "« Meet a deadline ».",
+   "lines": [
+    {
+     "en": "We will not be able to meet that deadline.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Le sillage est discret, ce qui correspond au brief.",
+   "en": "The sillage is discreet, which is in line with the brief.",
+   "note": "« In line with ».",
+   "lines": [
+    {
+     "en": "The sillage is discreet, which is in line with the brief.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Ces chiffres demandent à être confirmés.",
+   "en": "These figures need to be confirmed.",
+   "note": "« Need to be » + participe.",
+   "lines": [
+    {
+     "en": "These figures need to be confirmed.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Il faudrait en discuter de vive voix.",
+   "en": "We should discuss this in person.",
+   "note": "« Discuss » sans préposition.",
+   "lines": [
+    {
+     "en": "We should discuss this in person.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Notre magasin amiral est en deçà des objectifs.",
+   "en": "Our flagship store is behind target.",
+   "note": "« Behind target ».",
+   "lines": [
+    {
+     "en": "Our flagship store is behind target.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "La marque a été fondée il y a plus d'un siècle.",
+   "en": "The brand was founded over a century ago.",
+   "note": "« Over » plutôt que « more than » à l'oral.",
+   "lines": [
+    {
+     "en": "The brand was founded over a century ago.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Rien ne prouve que cette tendance va durer.",
+   "en": "There is no evidence that this trend will last.",
+   "note": "« Evidence » est indénombrable.",
+   "lines": [
+    {
+     "en": "There is no evidence that this trend will last.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Je préférerais que nous en reparlions la semaine prochaine.",
+   "en": "I would rather we came back to this next week.",
+   "note": "« Would rather » + prétérit.",
+   "lines": [
+    {
+     "en": "I would rather we came back to this next week.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Nous avons sous-estimé le temps nécessaire.",
+   "en": "We underestimated how long it would take.",
+   "note": "Tournure plus idiomatique que le calque nominal.",
+   "lines": [
+    {
+     "en": "We underestimated how long it would take.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Cette gamme représente un tiers de notre chiffre d'affaires.",
+   "en": "This range accounts for a third of our turnover.",
+   "note": "« Account for ».",
+   "lines": [
+    {
+     "en": "This range accounts for a third of our turnover.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Le lancement a été repoussé à la rentrée.",
+   "en": "The launch has been put back to September.",
+   "note": "L'anglais n'a pas de mot pour « la rentrée ».",
+   "lines": [
+    {
+     "en": "The launch has been put back to September.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Les consommateurs sont de plus en plus exigeants.",
+   "en": "Consumers are increasingly demanding.",
+   "note": "« Increasingly » évite « more and more ».",
+   "lines": [
+    {
+     "en": "Consumers are increasingly demanding.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Il vaudrait mieux attendre les résultats de l'étude.",
+   "en": "We had better wait for the results of the study.",
+   "note": "« Had better » + base verbale.",
+   "lines": [
+    {
+     "en": "We had better wait for the results of the study.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Je tenais à vous remercier pour votre réactivité.",
+   "en": "I wanted to thank you for responding so quickly.",
+   "note": "« Réactivité » n'a pas d'équivalent nominal naturel.",
+   "lines": [
+    {
+     "en": "I wanted to thank you for responding so quickly.",
+     "v": "gb"
+    }
+   ]
+  },
+  {
+   "fr": "Cela fait trois ans que nous travaillons avec eux.",
+   "en": "We have been working with them for three years.",
+   "note": "Present perfect continu, « for » + durée.",
+   "lines": [
+    {
+     "en": "We have been working with them for three years.",
+     "v": "gb"
+    }
+   ]
+  }
  ]
 }

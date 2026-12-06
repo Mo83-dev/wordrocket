@@ -220,6 +220,75 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
 .prop{opacity:0;transform-box:fill-box;transform-origin:center bottom;
   transform:scale(.4) translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
 .prop.on{opacity:1;transform:scale(1) translateY(0)}
+/* ========== PROFIL ADULTE : habillage sobre ==========
+   Mêmes variables, valeurs différentes : toute l'application suit,
+   sans qu'aucun composant ait à connaître le thème. */
+body.adulte{
+  --void:#14161A; --deep:#1C1F25; --panel:#232730; --edge:#343A45;
+  --cyan:#5FB3A3; --amber:#C9A227; --coral:#C06A5E; --violet:#8A93A8;
+  --cream:#E8E6E1; --dim:#8A8F99;
+  --round: -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;
+  background-image:none;
+}
+body.adulte .brand{letter-spacing:.01em;font-weight:700}
+body.adulte .brand em{font-style:normal;color:var(--cyan)}
+body.adulte .players{margin-bottom:18px}
+body.adulte .pcard{border-radius:10px}
+body.adulte .cta,body.adulte .opt,body.adulte .icon-btn{border-radius:10px;box-shadow:none}
+body.adulte .cta:active,body.adulte .opt:active{transform:none;opacity:.82}
+
+/* l'objectif de la semaine */
+.adg{border:1px solid var(--edge);border-radius:10px;padding:14px 16px;margin-bottom:16px;
+  background:var(--deep)}
+.adg-h{display:flex;justify-content:space-between;align-items:baseline;
+  font-size:13px;color:var(--dim);letter-spacing:.03em;text-transform:uppercase}
+.adg-h b{font-size:19px;color:var(--cream);letter-spacing:0;text-transform:none}
+.adg-b{height:5px;border-radius:3px;background:var(--panel);margin:10px 0 8px;overflow:hidden}
+.adg-b i{display:block;height:100%;background:var(--cyan);border-radius:3px;
+  transition:width .4s ease}
+.adg-n{font-size:13px;color:var(--dim)}
+
+/* la liste des exercices */
+.adx{display:flex;align-items:center;gap:14px;width:100%;text-align:left;
+  border:1px solid var(--edge);border-radius:10px;background:var(--deep);
+  padding:15px 16px;margin-bottom:9px;color:var(--cream);font-family:var(--round)}
+.adx:active{background:var(--panel)}
+.adx-e{font-size:19px;color:var(--cyan);width:22px;text-align:center;flex:0 0 22px}
+.adx-t{flex:1}
+.adx-t b{display:block;font-size:16px;font-weight:650}
+.adx-t small{display:block;font-size:12.5px;color:var(--dim);margin-top:2px;line-height:1.35}
+.adx-n{font-size:12.5px;color:var(--dim);font-variant-numeric:tabular-nums}
+
+/* l'exercice lui-même */
+.adq{font-size:13px;color:var(--dim);margin:0 0 12px;letter-spacing:.02em}
+.adf{border:1px solid var(--edge);border-left:3px solid var(--dim);border-radius:8px;
+  background:var(--deep);padding:14px 16px;font-size:17px;line-height:1.5;margin-bottom:14px}
+.adf-dit{border-left-color:var(--coral);color:var(--dim)}
+.adf-ok{border-left-color:var(--cyan);font-weight:600}
+.adpq{font-size:14px;color:var(--dim);line-height:1.5;margin:0 0 18px;
+  border-left:2px solid var(--edge);padding-left:12px}
+#adJeu textarea{width:100%;border:1px solid var(--edge);border-radius:8px;
+  background:var(--void);color:var(--cream);font-family:var(--round);font-size:16px;
+  padding:13px 14px;line-height:1.5;resize:vertical;margin-bottom:14px}
+#adJeu textarea:focus{outline:none;border-color:var(--cyan)}
+.adv{font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:700;
+  margin-bottom:12px}
+.adv.bon{color:var(--cyan)} .adv.rate{color:var(--coral)}
+.adauto{display:flex;gap:10px}
+.adauto .cta{flex:1;margin:0}
+#adJeu .speak.mini{margin:0 0 0 8px;width:26px;height:26px;min-width:26px;font-size:12px;
+  border-radius:50%;box-shadow:none;vertical-align:-6px}
+
+/* le carnet */
+.cn{border:1px solid var(--edge);border-radius:10px;padding:13px 15px;margin-bottom:9px;
+  background:var(--deep)}
+.cn-r{font-size:14.5px;line-height:1.45}
+.cn-n{display:inline-block;margin-left:8px;font-size:11.5px;color:var(--amber);
+  font-weight:700;vertical-align:1px}
+.cn-e{font-size:14px;color:var(--dim);margin-top:7px;font-style:italic}
+.cn-e .speak.mini{width:24px;height:24px;min-width:24px;font-size:11px;border-radius:50%;
+  box-shadow:none;margin-left:7px;vertical-align:-5px;font-style:normal}
+
 /* --- conversations --- */
 #cvScene{max-width:360px;margin:0 auto 12px;border-radius:16px;overflow:hidden;
   border:3px solid var(--edge);background:#2E6E96}
@@ -446,7 +515,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
     <button class="icon-btn" id="toSettings" aria-label="Réglages">⚙</button>
   </div>
 
-  <div class="gauge">
+  <div class="gauge" id="gaugeBox">
     <div class="fill" id="gFill"></div>
     <div class="rocket" id="gRocket">🚀</div>
     <div class="lbl" id="gLbl">Mots maîtrisés</div>
@@ -456,6 +525,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
   <div id="goalBox" class="goal"></div>
   <div id="sessBox"></div>
   <div class="players" id="players"></div>
+  <div id="adGoal"></div>
+  <div id="adBox"></div>
   <p id="modesNote" class="note" style="display:none"></p>
   <div class="modes" id="modes">
     <p class="seclabel">Les mots</p>
@@ -648,6 +719,26 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
     <div style="width:40px"></div>
   </div>
   <div id="cvBox"></div>
+</section>
+
+<!-- ================= EXERCICE ADULTE ================= -->
+<section class="screen" id="s-ad">
+  <div class="bar">
+    <button class="icon-btn" id="adQuit" aria-label="Quitter">✕</button>
+    <div class="brand" id="adTitre" style="font-size:16px">Exercice</div>
+    <div id="adPas" style="width:52px;text-align:right;font-size:13px;color:var(--dim)"></div>
+  </div>
+  <div id="adJeu"></div>
+</section>
+
+<!-- ================= CARNET ================= -->
+<section class="screen" id="s-carnet">
+  <div class="bar">
+    <button class="icon-btn" id="cnQuit" aria-label="Retour">←</button>
+    <div class="brand" style="font-size:16px">Mon carnet</div>
+    <div style="width:40px"></div>
+  </div>
+  <div id="cnBox"></div>
 </section>
 
 <!-- ================= RÉGLAGES ================= -->
@@ -1251,9 +1342,17 @@ farm:{label:'The farm',emo:'🐄',
 let WORDS={1:[],2:[],p1:[],p2:[],d1:[],d2:[]};
 const defaultPlayers=[
   {name:'Joueur 1',level:1,srs:{},stars:0,streak:0,last:0},
-  {name:'Joueur 2',level:2,srs:{},stars:0,streak:0,last:0}
+  {name:'Joueur 2',level:2,srs:{},stars:0,streak:0,last:0},
+  {name:'Adulte',  level:3,srs:{},stars:0,streak:0,last:0}
 ];
 let P=S.get('players',null)||defaultPlayers;
+/* les installations existantes n'ont que deux profils : on ajoute le troisième
+   une seule fois, sans toucher aux deux premiers ni à leurs acquis */
+if(!S.get('p3ajoute',false)){
+  if(P.length<3 && !P.some(x=>(x.level|0)===3))
+    P.push({name:'Adulte',level:3,srs:{},stars:0,streak:0,last:0});
+  S.set('p3ajoute',true); S.set('players',P);
+}
 let who=S.get('who',0);
 
 function save(){S.set('players',P);S.set('who',who)}
@@ -1329,7 +1428,7 @@ function distractors(p,w,k,field){
 /* ========================================================= */
 /* Navigation                                                */
 /* ========================================================= */
-const screens=['s-home','s-game','s-end','s-set','s-pick','s-dial','s-arcade','s-rep','s-ile','s-games','s-dj','s-rn','s-conv'];
+const screens=['s-home','s-game','s-end','s-set','s-pick','s-dial','s-arcade','s-rep','s-ile','s-games','s-dj','s-rn','s-conv','s-ad','s-carnet'];
 function show(id){
   screens.forEach(s=>document.getElementById(s).classList.toggle('on',s===id));
   window.scrollTo(0,0);
@@ -1359,9 +1458,17 @@ function renderHome(){
     `<button class="pcard${i===who?' on':''}" data-p="${i}">
        <div class="nm">${esc(x.name)}</div>
        <div class="lv">Niveau ${x.level} · ${mastered(x)+masteredS(x)} acquis</div>
-       <div class="st">${x.stars||0}★</div></button>`).join('');
+       ${(x.level|0)===3 ? '' : `<div class="st">${x.stars||0}★</div>`}</button>`).join('');
 
-  renderGoal(); renderSess(); renderModes(); renderArc(); renderIle();
+  const ad = estAdulte(me());
+  document.body.classList.toggle('adulte', ad);
+  for(const [id,v] of [['goalBox',!ad],['sessBox',!ad],['modes',!ad],['gaugeBox',!ad],
+                       ['arcBox',!ad],['ileBox',!ad],['adBox',ad],['adGoal',ad]]){
+    const e=document.getElementById(id);
+    if(e) e.style.display = v ? '' : 'none';
+  }
+  if(ad){ renderAdulte(); }
+  else { renderGoal(); renderSess(); renderModes(); renderArc(); renderIle(); }
 
   const msg=document.getElementById('homeMsg');
   if(!n){msg.style.display='block';
@@ -4753,6 +4860,284 @@ function convSession(){
   CV.sess=true;
 }
 
+/* ========================================================= */
+/* PROFIL ADULTE — B2 vers C1                                 */
+/* Cinq exercices qui demandent de produire ou de discriminer */
+/* finement, plus un carnet nourri par les fautes commises.   */
+/* Ni jeux, ni île, ni verrou quotidien : un objectif par     */
+/* semaine, discret.                                          */
+/* ========================================================= */
+
+function estAdulte(p){ return (p.level|0) === 3; }
+
+const AD_EXOS = {
+  corr:  {k:'dxcorr',  t:'Corriger',      e:'✎',
+          d:"Une erreur par phrase. Trouve-la et récris."},
+  mot:   {k:'dxmot',   t:'Le mot juste',  e:'◆',
+          d:"Entre proches voisins, lequel va ici ?"},
+  coll:  {k:'dxcoll',  t:'Collocations',  e:'⚭',
+          d:"Quel verbe se marie avec ce nom ?"},
+  refo:  {k:'dxrefo',  t:'Reformuler',    e:'↻',
+          d:"Récris plus simplement, puis compare."},
+  theme: {k:'dxtheme', t:'Thème',         e:'⇄',
+          d:"Du français vers l'anglais, puis compare."}
+};
+
+function adLot(type){ return WORDS[AD_EXOS[type].k] || []; }
+
+/* un item est repéré dans la révision espacée par son anglais */
+function adCle(type, it){ return '@'+type+':'+(it.w || it.q || it.fr || it.en); }
+
+let AD = null;
+
+/* ---------------- l'objectif de la semaine ---------------- */
+function semaine(){ return Math.floor((today()+3)/7); }   /* semaines pleines */
+function adSem(p){
+  if(!p.sem || p.sem.n !== semaine()) p.sem = {n:semaine(), fait:0, sec:0};
+  return p.sem;
+}
+function adCible(p){ return (p.semCible|0) || 60; }       /* items par semaine */
+
+function renderAdGoal(){
+  const p=me(), el=document.getElementById('adGoal');
+  if(!el) return;
+  const s=adSem(p), c=adCible(p), pct=Math.min(100, Math.round(s.fait/c*100));
+  el.innerHTML=`
+    <div class="adg">
+      <div class="adg-h"><span>Cette semaine</span><b>${s.fait} / ${c}</b></div>
+      <div class="adg-b"><i style="width:${pct}%"></i></div>
+      <div class="adg-n">${s.fait>=c
+        ? "Objectif atteint. Tout le reste est du bonus."
+        : `${c-s.fait} exercices pour atteindre l'objectif · ${mmss(s.sec)} de travail`}</div>
+    </div>`;
+}
+
+function adCompte(p, juste){
+  const s=adSem(p);
+  s.fait++;
+  if(juste) p.stars=(p.stars||0)+1;
+  save();
+}
+
+/* ---------------- l'accueil adulte ---------------- */
+function renderAdulte(){
+  const p=me(), el=document.getElementById('adBox');
+  if(!el) return;
+  el.innerHTML = Object.entries(AD_EXOS).map(([id,x])=>{
+    const lot=adLot(id);
+    const acquis=lot.filter(it=>box(p,{en:adCle(id,it)})>=3).length;
+    return `<button class="adx" data-adx="${id}">
+      <span class="adx-e">${x.e}</span>
+      <span class="adx-t"><b>${x.t}</b><small>${esc(x.d)}</small></span>
+      <span class="adx-n">${acquis}/${lot.length}</span></button>`;
+  }).join('')
+  + `<button class="adx" data-adx="carnet">
+       <span class="adx-e">✦</span>
+       <span class="adx-t"><b>Mon carnet</b><small>Les règles sur lesquelles tu as buté</small></span>
+       <span class="adx-n">${(p.carnet||[]).length}</span></button>`;
+  el.querySelectorAll('[data-adx]').forEach(b=>{
+    b.onclick=()=>{ unlockAudio(); markAct();
+      b.dataset.adx==='carnet' ? openCarnet() : adStart(b.dataset.adx); };
+  });
+  renderAdGoal();
+}
+
+/* ---------------- une série ---------------- */
+const AD_SERIE = 8;
+
+function adStart(type){
+  const p=me(), lot=adLot(type);
+  if(!lot.length) return;
+  /* même file que pour les enfants : ce qui est dû, puis du neuf */
+  const faux = lot.map(it=>({...it, en:adCle(type,it), _it:it}));
+  const q = queue(p, Math.min(AD_SERIE, faux.length), faux);
+  AD = { type, q, i:0, ok:0, t0:Date.now() };
+  show('s-ad');
+  adEtape();
+}
+
+function adQuit(){
+  if(AD && AD.i>0) adFinSerie(true);
+  AD=null;
+  renderHome(); show('s-home');
+}
+
+function adEtape(){
+  if(!AD) return;
+  if(AD.i >= AD.q.length) return adFinSerie();
+  const x=AD_EXOS[AD.type], it=AD.q[AD.i]._it;
+  document.getElementById('adTitre').textContent=x.t;
+  document.getElementById('adPas').textContent=(AD.i+1)+' / '+AD.q.length;
+  const box_=document.getElementById('adJeu');
+  ({corr:adCorr, mot:adQcm, coll:adQcm, refo:adLibre, theme:adLibre})[AD.type](box_, it);
+}
+
+/* --- Corriger : on récrit la phrase --- */
+function adCorr(box_, it){
+  box_.innerHTML=`
+    <p class="adq">Une erreur s'est glissée ici. Récris la phrase correctement.</p>
+    <div class="adf">${esc(it.w)}</div>
+    <textarea id="adIn" rows="2" autocapitalize="sentences" spellcheck="false"
+      placeholder="Ta version…"></textarea>
+    <button class="cta" id="adGo">Vérifier</button>`;
+  const inp=document.getElementById('adIn');
+  inp.focus();
+  const valider=()=>{
+    const dit=(inp.value||'').trim();
+    if(!dit) return;
+    const juste = adProche(dit, it.en);
+    adVerdict(juste, it.en, it.fr, dit);
+  };
+  document.getElementById('adGo').onclick=valider;
+  inp.addEventListener('keydown',e=>{ if(e.key==='Enter'&&!e.shiftKey){ e.preventDefault(); valider(); } });
+}
+
+/* comparaison tolérante : ponctuation, casse et espaces ne comptent pas */
+function adNorm(s){
+  return s.toLowerCase().replace(/[’']/g,"'").replace(/[.,;:!?]/g,'')
+          .replace(/\s+/g,' ').trim();
+}
+function adProche(a,b){ return adNorm(a)===adNorm(b); }
+
+/* --- Le mot juste et Collocations : un choix, quatre propositions --- */
+function adQcm(box_, it){
+  const opts=shuffle(it.o.map((t,k)=>({t,k})));
+  box_.innerHTML=`
+    <p class="adq">${AD.type==='coll' ? 'Quel verbe convient ?' : 'Lequel va ici ?'}</p>
+    <div class="adf">${esc(it.q)}</div>
+    <div class="opts">${opts.map(o=>
+      `<button class="opt" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>`;
+  let fini=false;
+  box_.querySelector('.opts').onclick=e=>{
+    const b=e.target.closest('.opt'); if(!b||fini) return;
+    fini=true;
+    const juste = +b.dataset.k === it.a;
+    box_.querySelectorAll('.opt').forEach(x=>{
+      x.disabled=true;
+      if(+x.dataset.k===it.a) x.classList.add('good');
+      else if(x===b) x.classList.add('bad');
+    });
+    setTimeout(()=>adVerdict(juste, it.en, it.fr), juste?420:900);
+  };
+}
+
+/* --- Reformuler et Thème : on écrit, puis on se juge --- */
+function adLibre(box_, it){
+  const consigne = AD.type==='theme'
+    ? 'Rends cette phrase en anglais.' : 'Récris cette phrase en meilleur anglais.';
+  box_.innerHTML=`
+    <p class="adq">${consigne}</p>
+    <div class="adf">${esc(AD.type==='theme' ? it.fr : it.w)}</div>
+    <textarea id="adIn" rows="3" autocapitalize="sentences" spellcheck="false"
+      placeholder="Ta version…"></textarea>
+    <button class="cta" id="adGo">Voir le corrigé</button>`;
+  const inp=document.getElementById('adIn');
+  inp.focus();
+  document.getElementById('adGo').onclick=()=>{
+    const dit=(inp.value||'').trim();
+    if(!dit) return;
+    /* identique au modèle : inutile de demander, c'est juste */
+    if(adProche(dit, it.en)) return adVerdict(true, it.en, it.fr || it.note, dit);
+    box_.innerHTML=`
+      <p class="adq">Compare, puis dis-toi honnêtement si tu y étais.</p>
+      <div class="adf adf-dit">${esc(dit)}</div>
+      <div class="adf adf-ok">${esc(it.en)}
+        <button class="speak mini" id="adSay">🔊</button></div>
+      <p class="adpq">${esc(it.fr || it.note || '')}</p>
+      <div class="adauto">
+        <button class="cta ghost" id="adNon">J'étais à côté</button>
+        <button class="cta" id="adOui">J'y étais</button>
+      </div>`;
+    document.getElementById('adSay').onclick=()=>say(it.en,'gb');
+    document.getElementById('adOui').onclick=()=>adSuite(true, it);
+    document.getElementById('adNon').onclick=()=>{ adNoteCarnet(it); adSuite(false, it); };
+  };
+}
+
+function adVerdict(juste, modele, pourquoi, dit){
+  const box_=document.getElementById('adJeu');
+  const it=AD.q[AD.i]._it;
+  juste ? sfxGood() : sfxBad();
+  if(!juste) adNoteCarnet(it);
+  box_.innerHTML=`
+    <div class="adv ${juste?'bon':'rate'}">${juste?'Juste':'Pas tout à fait'}</div>
+    ${(!juste && dit)?`<div class="adf adf-dit">${esc(dit)}</div>`:''}
+    <div class="adf adf-ok">${esc(modele)}
+      <button class="speak mini" id="adSay">🔊</button></div>
+    <p class="adpq">${esc(pourquoi||'')}</p>
+    <button class="cta" id="adNext">Suivant</button>`;
+  document.getElementById('adSay').onclick=()=>say(modele,'gb');
+  say(modele,'gb');
+  document.getElementById('adNext').onclick=()=>adSuite(juste, it);
+}
+
+function adSuite(juste, it){
+  const p=me();
+  grade(p, {en:adCle(AD.type,it)}, juste);
+  adCompte(p, juste);
+  if(juste) AD.ok++;
+  AD.i++;
+  adEtape();
+}
+
+function adFinSerie(ecourtee){
+  const p=me(), s=adSem(p);
+  s.sec += Math.round((Date.now()-AD.t0)/1000);
+  touchStreak(p); save();
+  if(ecourtee){ AD=null; return; }
+  const n=AD.q.length, ok=AD.ok, type=AD.type;
+  AD=null;
+  const v=document.getElementById('toast');
+  v.innerHTML=`<div class="tcard" style="max-width:330px">
+      <div class="tem">${ok===n?'✦':'◆'}</div>
+      <b>${ok} sur ${n}</b>
+      <p style="margin:8px 0 0">${s.fait} exercices cette semaine sur ${adCible(p)}</p>
+      <button class="cta" id="adAgain">Une autre série</button>
+      <button class="cta ghost" id="adHome">Retour</button>
+    </div>`;
+  v.classList.add('on');
+  document.getElementById('adAgain').onclick=()=>{ v.classList.remove('on'); adStart(type); };
+  document.getElementById('adHome').onclick=()=>{
+    v.classList.remove('on'); renderHome(); show('s-home'); };
+}
+
+/* ---------------- le carnet ---------------- */
+function adNoteCarnet(it){
+  const p=me();
+  if(!Array.isArray(p.carnet)) p.carnet=[];
+  const regle=(it.fr || it.note || '').trim();
+  if(!regle) return;
+  const ex=it.en;
+  const f=p.carnet.find(x=>x.r===regle);
+  if(f){ f.n=(f.n||1)+1; f.q=today(); }
+  else p.carnet.push({r:regle, ex:ex, n:1, q:today()});
+  while(p.carnet.length>120) p.carnet.shift();
+  save();
+}
+
+function openCarnet(){
+  const p=me(), l=(p.carnet||[]).slice().sort((a,b)=>(b.n-a.n)||(b.q-a.q));
+  document.getElementById('cnBox').innerHTML = !l.length
+    ? `<p class="note">Rien pour l'instant. Chaque erreur viendra se ranger ici,
+        avec sa règle — et les plus tenaces remonteront en tête.</p>`
+    : `<p class="note" style="margin:0 0 14px">${l.length} règle${l.length>1?'s':''},
+        les plus récurrentes en premier.</p>`
+      + l.map(x=>`<div class="cn">
+          <div class="cn-r">${esc(x.r)}${x.n>1?`<span class="cn-n">${x.n}×</span>`:''}</div>
+          <div class="cn-e">${esc(x.ex)}
+            <button class="speak mini" data-say="${esc(x.ex)}">🔊</button></div>
+        </div>`).join('')
+      + `<button class="cta ghost" id="cnVide" style="margin-top:16px">Vider le carnet</button>`;
+  document.querySelectorAll('#cnBox [data-say]').forEach(b=>
+    b.onclick=()=>say(b.dataset.say,'gb'));
+  const v=document.getElementById('cnVide');
+  if(v) v.onclick=()=>{
+    if(!confirm('Vider le carnet ?')) return;
+    me().carnet=[]; save(); openCarnet();
+  };
+  show('s-carnet');
+}
+
 document.getElementById('arcQuit').onclick=closeArcade;
 document.getElementById('repQuit').onclick=closeRepeat;
 document.getElementById('ileQuit').onclick=closeIle;
@@ -4760,6 +5145,8 @@ document.getElementById('gmQuit').onclick=()=>{ renderHome(); show('s-home'); };
 document.getElementById('djQuit').onclick=closeDj;
 document.getElementById('rnQuit').onclick=closeRn;
 document.getElementById('cvQuit').onclick=closeConv;
+document.getElementById('adQuit').onclick=adQuit;
+document.getElementById('cnQuit').onclick=()=>{ renderHome(); show('s-home'); };
 document.getElementById('repListen').onclick=()=>{ if(RP)say(RP.q[RP.i].en); };
 (function(){
   const m=document.getElementById('micBtn');
@@ -4893,6 +5280,7 @@ function renderSettings(){
       <select data-lv="${i}" style="margin-top:8px">
         <option value="1"${x.level==1?' selected':''}>Niveau 1 — primaire</option>
         <option value="2"${x.level==2?' selected':''}>Niveau 2 — collège</option>
+        <option value="3"${x.level==3?' selected':''}>Niveau 3 — adulte B2-C1</option>
       </select>
     </div>`).join('');
   document.querySelectorAll('[data-nm]').forEach(inp=>inp.onchange=()=>{

@@ -13988,7 +13988,7 @@
    }
   }
  ],
- "c1": [
+ "dc1": [
   {
    "id": "c1a",
    "place": "food",
@@ -14135,7 +14135,109 @@
      "say": "Thank you. Have a nice day!",
      "end": "Tu as fait ta course et tu es resté poli du début à la fin."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Good morning! What would you like today?",
+     "v": "gb"
+    },
+    {
+     "en": "Two apples, please.",
+     "v": "gb"
+    },
+    {
+     "en": "Apples.",
+     "v": "gb"
+    },
+    {
+     "en": "I am looking, thank you.",
+     "v": "gb"
+    },
+    {
+     "en": "Of course. Take your time.",
+     "v": "gb"
+    },
+    {
+     "en": "I would like some bread.",
+     "v": "gb"
+    },
+    {
+     "en": "I want bread.",
+     "v": "gb"
+    },
+    {
+     "en": "Where is the milk?",
+     "v": "gb"
+    },
+    {
+     "en": "The milk is over there, next to the eggs.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you very much.",
+     "v": "gb"
+    },
+    {
+     "en": "Okay.",
+     "v": "gb"
+    },
+    {
+     "en": "Here you are. Anything else?",
+     "v": "gb"
+    },
+    {
+     "en": "No, thank you. How much is it?",
+     "v": "gb"
+    },
+    {
+     "en": "How much?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, a cake, please.",
+     "v": "gb"
+    },
+    {
+     "en": "A chocolate cake? It is very good.",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, please. How much is it?",
+     "v": "gb"
+    },
+    {
+     "en": "No, a small one.",
+     "v": "gb"
+    },
+    {
+     "en": "That is four euros, please.",
+     "v": "gb"
+    },
+    {
+     "en": "Here you are.",
+     "v": "gb"
+    },
+    {
+     "en": "I only have three euros.",
+     "v": "gb"
+    },
+    {
+     "en": "No problem. Take the bread, then.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. Goodbye!",
+     "v": "gb"
+    },
+    {
+     "en": "See you next time!",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. Have a nice day!",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c1b",
@@ -14289,7 +14391,113 @@
      "say": "Have a good first day!",
      "end": "Tu t'es présenté et tu as demandé ton chemin."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Hello! You are new here. What is your name?",
+     "v": "gb"
+    },
+    {
+     "en": "My name is Alex. Nice to meet you.",
+     "v": "gb"
+    },
+    {
+     "en": "Alex.",
+     "v": "gb"
+    },
+    {
+     "en": "Sorry, I do not understand.",
+     "v": "gb"
+    },
+    {
+     "en": "No problem. What is your name?",
+     "v": "gb"
+    },
+    {
+     "en": "My name is Alex.",
+     "v": "gb"
+    },
+    {
+     "en": "Welcome, Alex. How old are you?",
+     "v": "gb"
+    },
+    {
+     "en": "I am nine years old.",
+     "v": "gb"
+    },
+    {
+     "en": "I have nine years.",
+     "v": "gb"
+    },
+    {
+     "en": "Good. Do you like school?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, I like English.",
+     "v": "gb"
+    },
+    {
+     "en": "Not very much.",
+     "v": "gb"
+    },
+    {
+     "en": "I like the playground!",
+     "v": "gb"
+    },
+    {
+     "en": "Wonderful. What else do you like?",
+     "v": "gb"
+    },
+    {
+     "en": "I like drawing and football.",
+     "v": "gb"
+    },
+    {
+     "en": "Drawing.",
+     "v": "gb"
+    },
+    {
+     "en": "That is all right. What do you like doing?",
+     "v": "gb"
+    },
+    {
+     "en": "I like playing with my friends.",
+     "v": "gb"
+    },
+    {
+     "en": "I like animals.",
+     "v": "gb"
+    },
+    {
+     "en": "Your classroom is upstairs, on the left.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. See you later!",
+     "v": "gb"
+    },
+    {
+     "en": "Can you say it again, please?",
+     "v": "gb"
+    },
+    {
+     "en": "Of course. Upstairs, and then on the left.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you very much!",
+     "v": "gb"
+    },
+    {
+     "en": "Do not hesitate to ask. Have a good day!",
+     "v": "gb"
+    },
+    {
+     "en": "Have a good first day!",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c1c",
@@ -14438,7 +14646,109 @@
      "say": "Come on, let us go!",
      "end": "Tu t'es fait des amis au parc."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Hi! Do you want to play with us?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, I would love to.",
+     "v": "us"
+    },
+    {
+     "en": "Yes.",
+     "v": "us"
+    },
+    {
+     "en": "What are you playing?",
+     "v": "us"
+    },
+    {
+     "en": "We are playing football. Do you like it?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, I play every Wednesday.",
+     "v": "us"
+    },
+    {
+     "en": "No, but I can try.",
+     "v": "us"
+    },
+    {
+     "en": "Great! Can you run fast?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, I am quite fast.",
+     "v": "us"
+    },
+    {
+     "en": "No, I am very slow!",
+     "v": "us"
+    },
+    {
+     "en": "Oh no, it is starting to rain.",
+     "v": "us"
+    },
+    {
+     "en": "Let us go under the tree.",
+     "v": "us"
+    },
+    {
+     "en": "I do not care.",
+     "v": "us"
+    },
+    {
+     "en": "I have an umbrella.",
+     "v": "us"
+    },
+    {
+     "en": "Good idea. Are you cold?",
+     "v": "us"
+    },
+    {
+     "en": "A little. Have you got a jumper?",
+     "v": "us"
+    },
+    {
+     "en": "No, I am fine.",
+     "v": "us"
+    },
+    {
+     "en": "Lucky you! Can I come under it?",
+     "v": "us"
+    },
+    {
+     "en": "Of course, come here.",
+     "v": "us"
+    },
+    {
+     "en": "No.",
+     "v": "us"
+    },
+    {
+     "en": "Look, the sun is back!",
+     "v": "us"
+    },
+    {
+     "en": "Let us play again!",
+     "v": "us"
+    },
+    {
+     "en": "I have to go home now.",
+     "v": "us"
+    },
+    {
+     "en": "All right. See you tomorrow!",
+     "v": "us"
+    },
+    {
+     "en": "Come on, let us go!",
+     "v": "us"
+    }
+   ]
   },
   {
    "id": "c1d",
@@ -14586,7 +14896,109 @@
      "say": "Goodbye, and take care!",
      "end": "Tu as su dire où tu avais mal."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Hello. Sit down. What is the matter?",
+     "v": "gb"
+    },
+    {
+     "en": "My head hurts.",
+     "v": "gb"
+    },
+    {
+     "en": "My stomach hurts a lot.",
+     "v": "gb"
+    },
+    {
+     "en": "I am very tired.",
+     "v": "gb"
+    },
+    {
+     "en": "Since when?",
+     "v": "gb"
+    },
+    {
+     "en": "Since this morning.",
+     "v": "gb"
+    },
+    {
+     "en": "Two days.",
+     "v": "gb"
+    },
+    {
+     "en": "Did you eat something strange?",
+     "v": "gb"
+    },
+    {
+     "en": "I ate a lot of cake yesterday.",
+     "v": "gb"
+    },
+    {
+     "en": "No, nothing special.",
+     "v": "gb"
+    },
+    {
+     "en": "Do you sleep well at night?",
+     "v": "gb"
+    },
+    {
+     "en": "No, I wake up very early.",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, I sleep nine hours.",
+     "v": "gb"
+    },
+    {
+     "en": "Let me take your temperature.",
+     "v": "gb"
+    },
+    {
+     "en": "All right.",
+     "v": "gb"
+    },
+    {
+     "en": "Is it going to hurt?",
+     "v": "gb"
+    },
+    {
+     "en": "Not at all. It takes one second.",
+     "v": "gb"
+    },
+    {
+     "en": "Good. I am ready.",
+     "v": "gb"
+    },
+    {
+     "en": "Nothing serious. Drink water and rest.",
+     "v": "gb"
+    },
+    {
+     "en": "Can I go to school tomorrow?",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you, doctor.",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, if you feel better.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you very much, doctor.",
+     "v": "gb"
+    },
+    {
+     "en": "Good. Off you go.",
+     "v": "gb"
+    },
+    {
+     "en": "Goodbye, and take care!",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c1e",
@@ -14721,7 +15133,101 @@
      "say": "Off you go. Have a good day!",
      "end": "Tu as pris ton petit-déjeuner et tu es parti à l'heure."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Good morning! Did you sleep well?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, very well, thank you.",
+     "v": "us"
+    },
+    {
+     "en": "No, I had a bad dream.",
+     "v": "us"
+    },
+    {
+     "en": "Oh dear. Do you want to tell me?",
+     "v": "us"
+    },
+    {
+     "en": "There was a big dog.",
+     "v": "us"
+    },
+    {
+     "en": "No, it is all right now.",
+     "v": "us"
+    },
+    {
+     "en": "What would you like for breakfast?",
+     "v": "us"
+    },
+    {
+     "en": "Some toast and jam, please.",
+     "v": "us"
+    },
+    {
+     "en": "Cereal, please.",
+     "v": "us"
+    },
+    {
+     "en": "I am not hungry.",
+     "v": "us"
+    },
+    {
+     "en": "You must eat something before school.",
+     "v": "us"
+    },
+    {
+     "en": "All right, just a banana.",
+     "v": "us"
+    },
+    {
+     "en": "No.",
+     "v": "us"
+    },
+    {
+     "en": "Here you are. Careful, it is hot.",
+     "v": "us"
+    },
+    {
+     "en": "Thank you. Can I have some juice?",
+     "v": "us"
+    },
+    {
+     "en": "Give me juice.",
+     "v": "us"
+    },
+    {
+     "en": "Of course. Have you got everything for school?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, my bag is ready.",
+     "v": "us"
+    },
+    {
+     "en": "No, I cannot find my shoes!",
+     "v": "us"
+    },
+    {
+     "en": "They are under your bed, I think.",
+     "v": "us"
+    },
+    {
+     "en": "You are right. Thank you!",
+     "v": "us"
+    },
+    {
+     "en": "Quick, the bus is coming!",
+     "v": "us"
+    },
+    {
+     "en": "Off you go. Have a good day!",
+     "v": "us"
+    }
+   ]
   },
   {
    "id": "c1f",
@@ -14863,10 +15369,108 @@
      "say": "You are always welcome here.",
      "end": "Tu as aidé à la ferme et posé les bonnes questions."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Welcome to the farm! Do you like animals?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, very much!",
+     "v": "gb"
+    },
+    {
+     "en": "I am a little afraid of cows.",
+     "v": "gb"
+    },
+    {
+     "en": "Do not worry. Daisy is very gentle.",
+     "v": "gb"
+    },
+    {
+     "en": "Can I touch her?",
+     "v": "gb"
+    },
+    {
+     "en": "I prefer to watch.",
+     "v": "gb"
+    },
+    {
+     "en": "Would you like to help me this morning?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, what can I do?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, I want.",
+     "v": "gb"
+    },
+    {
+     "en": "Take this bucket to the hens, please.",
+     "v": "gb"
+    },
+    {
+     "en": "Where are the hens?",
+     "v": "gb"
+    },
+    {
+     "en": "All right, I am going.",
+     "v": "gb"
+    },
+    {
+     "en": "Behind the red barn, on the right.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you, I will find them.",
+     "v": "gb"
+    },
+    {
+     "en": "Well done! Did you see anything?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, there is an egg!",
+     "v": "gb"
+    },
+    {
+     "en": "No, nothing today.",
+     "v": "gb"
+    },
+    {
+     "en": "Keep it. It is yours.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you! Can I come back?",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you very much.",
+     "v": "gb"
+    },
+    {
+     "en": "Never mind. Come back tomorrow morning.",
+     "v": "gb"
+    },
+    {
+     "en": "I will. Thank you!",
+     "v": "gb"
+    },
+    {
+     "en": "The hens will be ready for you.",
+     "v": "gb"
+    },
+    {
+     "en": "You are always welcome here.",
+     "v": "gb"
+    }
+   ]
   }
  ],
- "c2": [
+ "dc2": [
   {
    "id": "c2a",
    "place": "station",
@@ -15019,7 +15623,113 @@
      "say": "You are welcome. Have a good journey.",
      "end": "Tu as signalé le problème et obtenu une solution."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Can I help you?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, has the train to Nice been delayed?",
+     "v": "gb"
+    },
+    {
+     "en": "The train is late?",
+     "v": "gb"
+    },
+    {
+     "en": "I think I have missed my train.",
+     "v": "gb"
+    },
+    {
+     "en": "Which one were you taking?",
+     "v": "gb"
+    },
+    {
+     "en": "The ten o'clock to Nice.",
+     "v": "gb"
+    },
+    {
+     "en": "I am afraid it is forty minutes late.",
+     "v": "gb"
+    },
+    {
+     "en": "That is annoying. I will miss my connection.",
+     "v": "gb"
+    },
+    {
+     "en": "It is not grave.",
+     "v": "gb"
+    },
+    {
+     "en": "Never mind, I am not in a hurry.",
+     "v": "gb"
+    },
+    {
+     "en": "Let me check. Where are you going after Nice?",
+     "v": "gb"
+    },
+    {
+     "en": "To Monaco. I am meeting my cousin.",
+     "v": "gb"
+    },
+    {
+     "en": "Monaco.",
+     "v": "gb"
+    },
+    {
+     "en": "Then you can wait in the café over there.",
+     "v": "gb"
+    },
+    {
+     "en": "Good idea. Is there a toilet nearby?",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. I will wait there.",
+     "v": "gb"
+    },
+    {
+     "en": "There is another train at six. Shall I book it?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, please. Would I pay extra?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes. How much it costs?",
+     "v": "gb"
+    },
+    {
+     "en": "No, the delay is our fault. Here is your new ticket.",
+     "v": "gb"
+    },
+    {
+     "en": "That is very kind of you.",
+     "v": "gb"
+    },
+    {
+     "en": "Good.",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, at the end of platform two.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you for your help.",
+     "v": "gb"
+    },
+    {
+     "en": "Not at all. Enjoy your coffee.",
+     "v": "gb"
+    },
+    {
+     "en": "You are welcome. Have a good journey.",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c2b",
@@ -15178,7 +15888,117 @@
      "say": "That is what I am here for.",
      "end": "Tu as demandé de l'aide et compris comment travailler une source."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "You look worried. Can I help?",
+     "v": "gb"
+    },
+    {
+     "en": "I have to write an essay and I have not started.",
+     "v": "gb"
+    },
+    {
+     "en": "I search a book about the environment.",
+     "v": "gb"
+    },
+    {
+     "en": "I am looking for a book about the environment.",
+     "v": "gb"
+    },
+    {
+     "en": "Second shelf, on the left. When is it due?",
+     "v": "gb"
+    },
+    {
+     "en": "Next Friday, unfortunately.",
+     "v": "gb"
+    },
+    {
+     "en": "That is still enough time. What is the subject?",
+     "v": "gb"
+    },
+    {
+     "en": "Whether plastic should be banned.",
+     "v": "gb"
+    },
+    {
+     "en": "About the pollution.",
+     "v": "gb"
+    },
+    {
+     "en": "Then you will need facts, not only opinions.",
+     "v": "gb"
+    },
+    {
+     "en": "Where can I find reliable figures?",
+     "v": "gb"
+    },
+    {
+     "en": "I will use the internet.",
+     "v": "gb"
+    },
+    {
+     "en": "Be careful: not every website can be trusted.",
+     "v": "gb"
+    },
+    {
+     "en": "How do I know which ones to trust?",
+     "v": "gb"
+    },
+    {
+     "en": "I know, I am not stupid.",
+     "v": "gb"
+    },
+    {
+     "en": "Start with this report. Take notes as you read.",
+     "v": "gb"
+    },
+    {
+     "en": "Should I copy the sentences I like?",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you, I will read it now.",
+     "v": "gb"
+    },
+    {
+     "en": "No. Put the ideas into your own words.",
+     "v": "gb"
+    },
+    {
+     "en": "I understand. And if I quote?",
+     "v": "gb"
+    },
+    {
+     "en": "That is harder, but I will try.",
+     "v": "gb"
+    },
+    {
+     "en": "Then say where it comes from. Always.",
+     "v": "gb"
+    },
+    {
+     "en": "Noted. Thank you for the advice.",
+     "v": "gb"
+    },
+    {
+     "en": "You will write a good essay.",
+     "v": "gb"
+    },
+    {
+     "en": "Good luck. Come back if you get stuck.",
+     "v": "gb"
+    },
+    {
+     "en": "I will. Thank you very much.",
+     "v": "gb"
+    },
+    {
+     "en": "That is what I am here for.",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c2c",
@@ -15331,7 +16151,113 @@
      "say": "Take your time. Call me if you need anything.",
      "end": "Tu as expliqué le problème et trouvé un arrangement."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Hello! Are you looking for something?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, I bought this jacket here last week.",
+     "v": "us"
+    },
+    {
+     "en": "I search a jacket.",
+     "v": "us"
+    },
+    {
+     "en": "I am just looking, thank you.",
+     "v": "us"
+    },
+    {
+     "en": "Take your time. Tell me if you need a size.",
+     "v": "us"
+    },
+    {
+     "en": "Actually, could I try this one on?",
+     "v": "us"
+    },
+    {
+     "en": "In fact, I have a problem with this jacket.",
+     "v": "us"
+    },
+    {
+     "en": "What seems to be the problem?",
+     "v": "us"
+    },
+    {
+     "en": "The zip is broken already.",
+     "v": "us"
+    },
+    {
+     "en": "It is too small. Could I exchange it?",
+     "v": "us"
+    },
+    {
+     "en": "Of course. What size do you need?",
+     "v": "us"
+    },
+    {
+     "en": "One size bigger, please.",
+     "v": "us"
+    },
+    {
+     "en": "More big.",
+     "v": "us"
+    },
+    {
+     "en": "I am sorry about that. Do you have the receipt?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, here it is.",
+     "v": "us"
+    },
+    {
+     "en": "No, I think I have thrown it away.",
+     "v": "us"
+    },
+    {
+     "en": "Without it I can only exchange, not refund.",
+     "v": "us"
+    },
+    {
+     "en": "An exchange would be fine.",
+     "v": "us"
+    },
+    {
+     "en": "That is not fair.",
+     "v": "us"
+    },
+    {
+     "en": "Would you prefer a refund or another jacket?",
+     "v": "us"
+    },
+    {
+     "en": "A refund, please.",
+     "v": "us"
+    },
+    {
+     "en": "Another one, if you have my size.",
+     "v": "us"
+    },
+    {
+     "en": "Here you are. The fitting room is on the right.",
+     "v": "us"
+    },
+    {
+     "en": "Thank you, I will try it on.",
+     "v": "us"
+    },
+    {
+     "en": "Here is your money back. Sorry again.",
+     "v": "us"
+    },
+    {
+     "en": "Take your time. Call me if you need anything.",
+     "v": "us"
+    }
+   ]
   },
   {
    "id": "c2d",
@@ -15488,7 +16414,117 @@
      "say": "Take care of that ankle.",
      "end": "Tu as compris le diagnostic et posé les bonnes questions."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "So, how did this happen?",
+     "v": "gb"
+    },
+    {
+     "en": "I fell while I was playing football.",
+     "v": "gb"
+    },
+    {
+     "en": "I was falling yesterday.",
+     "v": "gb"
+    },
+    {
+     "en": "Does it hurt when I press here?",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, a lot.",
+     "v": "gb"
+    },
+    {
+     "en": "Only a little.",
+     "v": "gb"
+    },
+    {
+     "en": "It is a sprain. Nothing is broken.",
+     "v": "gb"
+    },
+    {
+     "en": "Will I be able to play on Saturday?",
+     "v": "gb"
+    },
+    {
+     "en": "I can play Saturday?",
+     "v": "gb"
+    },
+    {
+     "en": "I am afraid not. You should rest for a week.",
+     "v": "gb"
+    },
+    {
+     "en": "But it is the final!",
+     "v": "gb"
+    },
+    {
+     "en": "All right. What should I do in the meantime?",
+     "v": "gb"
+    },
+    {
+     "en": "I understand. But playing now could make it worse.",
+     "v": "gb"
+    },
+    {
+     "en": "You are right. I will wait.",
+     "v": "gb"
+    },
+    {
+     "en": "I will play anyway.",
+     "v": "gb"
+    },
+    {
+     "en": "That is your choice. But do not say I did not warn you.",
+     "v": "gb"
+    },
+    {
+     "en": "I understand the risk.",
+     "v": "gb"
+    },
+    {
+     "en": "Actually, I will listen to you.",
+     "v": "gb"
+    },
+    {
+     "en": "Come back if it swells up.",
+     "v": "gb"
+    },
+    {
+     "en": "Ice, rest, and keep the foot up.",
+     "v": "gb"
+    },
+    {
+     "en": "How often should I put ice on it?",
+     "v": "gb"
+    },
+    {
+     "en": "Understood. Thank you, doctor.",
+     "v": "gb"
+    },
+    {
+     "en": "Twenty minutes, three times a day.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. Should I come back next week?",
+     "v": "gb"
+    },
+    {
+     "en": "Only if it still hurts on Friday.",
+     "v": "gb"
+    },
+    {
+     "en": "All right. Thank you very much.",
+     "v": "gb"
+    },
+    {
+     "en": "Take care of that ankle.",
+     "v": "gb"
+    }
+   ]
   },
   {
    "id": "c2e",
@@ -15630,7 +16666,105 @@
      "say": "See you on Saturday, then!",
      "end": "Tu as organisé la fête et réparti les tâches."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "So, how many people have you invited?",
+     "v": "us"
+    },
+    {
+     "en": "About fifteen, but some of them cannot come.",
+     "v": "us"
+    },
+    {
+     "en": "Fifteen persons.",
+     "v": "us"
+    },
+    {
+     "en": "Do you need a hand with anything?",
+     "v": "us"
+    },
+    {
+     "en": "That would be great, actually.",
+     "v": "us"
+    },
+    {
+     "en": "No, everything is ready.",
+     "v": "us"
+    },
+    {
+     "en": "What shall I bring?",
+     "v": "us"
+    },
+    {
+     "en": "Something to drink would be perfect.",
+     "v": "us"
+    },
+    {
+     "en": "Bring what you want.",
+     "v": "us"
+    },
+    {
+     "en": "Really? Even the music?",
+     "v": "us"
+    },
+    {
+     "en": "Now that you mention it, no.",
+     "v": "us"
+    },
+    {
+     "en": "Oh. I had forgotten about that.",
+     "v": "us"
+    },
+    {
+     "en": "Done. What time should I arrive?",
+     "v": "us"
+    },
+    {
+     "en": "Around four, if that suits you.",
+     "v": "us"
+    },
+    {
+     "en": "At four hours.",
+     "v": "us"
+    },
+    {
+     "en": "Perfect. Is it a surprise for your brother?",
+     "v": "us"
+    },
+    {
+     "en": "Yes, so do not say a word!",
+     "v": "us"
+    },
+    {
+     "en": "No, he knows everything already.",
+     "v": "us"
+    },
+    {
+     "en": "My lips are sealed. See you Saturday!",
+     "v": "us"
+    },
+    {
+     "en": "Thanks. I am really looking forward to it.",
+     "v": "us"
+    },
+    {
+     "en": "That is a shame. Surprises are the best part.",
+     "v": "us"
+    },
+    {
+     "en": "True, but he guessed on his own.",
+     "v": "us"
+    },
+    {
+     "en": "Then we will surprise him with the cake!",
+     "v": "us"
+    },
+    {
+     "en": "See you on Saturday, then!",
+     "v": "us"
+    }
+   ]
   },
   {
    "id": "c2f",
@@ -15772,7 +16906,105 @@
      "say": "Good. I will be looking out for it.",
      "end": "Tu as assumé le retard et négocié un délai."
     }
-   }
+   },
+   "lines": [
+    {
+     "en": "Your essay was due on Monday. What happened?",
+     "v": "gb"
+    },
+    {
+     "en": "I am sorry. I underestimated how long it would take.",
+     "v": "gb"
+    },
+    {
+     "en": "I forgot it.",
+     "v": "gb"
+    },
+    {
+     "en": "My computer broke down on Sunday.",
+     "v": "gb"
+    },
+    {
+     "en": "That happens. But you should have told me.",
+     "v": "gb"
+    },
+    {
+     "en": "You are right. I should have warned you.",
+     "v": "gb"
+    },
+    {
+     "en": "It is not my fault.",
+     "v": "gb"
+    },
+    {
+     "en": "Did you lose everything?",
+     "v": "gb"
+    },
+    {
+     "en": "No, I had saved most of it.",
+     "v": "gb"
+    },
+    {
+     "en": "Yes, I must start again from scratch.",
+     "v": "gb"
+    },
+    {
+     "en": "How much have you written so far?",
+     "v": "gb"
+    },
+    {
+     "en": "About two thirds of it.",
+     "v": "gb"
+    },
+    {
+     "en": "Only the introduction, I am afraid.",
+     "v": "gb"
+    },
+    {
+     "en": "Then let us be realistic. When can you hand it in?",
+     "v": "gb"
+    },
+    {
+     "en": "Could I have until Friday?",
+     "v": "gb"
+    },
+    {
+     "en": "I give it tomorrow.",
+     "v": "gb"
+    },
+    {
+     "en": "That is not bad. Finish it for tomorrow.",
+     "v": "gb"
+    },
+    {
+     "en": "I will. Thank you for understanding.",
+     "v": "gb"
+    },
+    {
+     "en": "Okay.",
+     "v": "gb"
+    },
+    {
+     "en": "Friday, then. But no later.",
+     "v": "gb"
+    },
+    {
+     "en": "Understood. Thank you, sir.",
+     "v": "gb"
+    },
+    {
+     "en": "Thank you. It will be on your desk on Friday.",
+     "v": "gb"
+    },
+    {
+     "en": "I will hold you to that.",
+     "v": "gb"
+    },
+    {
+     "en": "Good. I will be looking out for it.",
+     "v": "gb"
+    }
+   ]
   }
  ]
 }

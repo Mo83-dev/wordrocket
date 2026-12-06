@@ -220,6 +220,63 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
 .prop{opacity:0;transform-box:fill-box;transform-origin:center bottom;
   transform:scale(.4) translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
 .prop.on{opacity:1;transform:scale(1) translateY(0)}
+/* ===== Habillage « pastel » du profil adulte =====
+   Fond clair, rose poudré, formes rondes. Tout passe par les variables :
+   aucun composant n'a besoin de connaître le thème. */
+body.adulte.pastel{
+  --void:#FFF3F8; --deep:#FFFFFF; --panel:#FFE9F2; --edge:#F4C8DC;
+  --cyan:#D9548F; --amber:#E8A33C; --coral:#E2556B; --violet:#C79AD8;
+  --cream:#4C3742; --dim:#9B7B8A;
+  --round: ui-rounded,"SF Pro Rounded","Hiragino Maru Gothic ProN",
+           -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+  color:#4C3742;
+  background-color:#FFF3F8;
+  background-image:
+    radial-gradient(circle at 12% 14%, #FFE6F0 0 7px, transparent 8px),
+    radial-gradient(circle at 78% 26%, #FFEEDD 0 5px, transparent 6px),
+    radial-gradient(circle at 36% 52%, #F0EAFC 0 6px, transparent 7px),
+    radial-gradient(circle at 88% 68%, #FFE6F0 0 8px, transparent 9px),
+    radial-gradient(circle at 22% 84%, #E6F6EF 0 5px, transparent 6px),
+    radial-gradient(circle at 62% 92%, #FFEEDD 0 6px, transparent 7px);
+  background-size:420px 470px;
+  background-attachment:fixed;
+}
+body.adulte.pastel .bar,body.adulte.pastel .screen{background:transparent}
+body.adulte.pastel .brand{color:#C04A80}
+body.adulte.pastel .brand em{font-style:normal;color:#E79AB8}
+body.adulte.pastel .icon-btn{background:#FFF;border:2px solid var(--edge);color:#C04A80}
+body.adulte.pastel .pcard{background:#FFF;border:2px solid var(--edge);border-radius:16px}
+body.adulte.pastel .pcard.on{border-color:var(--cyan);background:#FFEFF6}
+body.adulte.pastel .pcard .nm,body.adulte.pastel .pcard .lv{color:#4C3742}
+body.adulte.pastel .adx,body.adulte.pastel .adg,body.adulte.pastel .cn{
+  background:#FFF;border:2px solid var(--edge);border-radius:16px}
+body.adulte.pastel .adx:active{background:#FFEFF6}
+body.adulte.pastel .adx-fort{border-color:var(--cyan);background:#FFEFF6}
+body.adulte.pastel .adx-e{color:var(--cyan)}
+body.adulte.pastel .adsec{color:#B98AA0}
+body.adulte.pastel .adf{background:#FFF;border:2px solid var(--edge);
+  border-left:4px solid #E7B7CC;border-radius:14px}
+body.adulte.pastel .adf-ok{border-left-color:#4FAE8C}
+body.adulte.pastel .adf-dit{border-left-color:var(--coral);color:#9B7B8A}
+body.adulte.pastel #adJeu textarea{background:#FFF;border:2px solid var(--edge);border-radius:14px}
+body.adulte.pastel .cta{background:var(--cyan);color:#FFF;border:none;border-radius:16px}
+body.adulte.pastel .cta.ghost{background:#FFF;color:var(--cyan);border:2px solid var(--edge)}
+body.adulte.pastel .opt{background:#FFF;border:2px solid var(--edge);color:#4C3742;border-radius:16px}
+body.adulte.pastel .opt.good{background:#E4F7EE;border-color:#4FAE8C;color:#1F6B52}
+body.adulte.pastel .opt.bad{background:#FFE6EA;border-color:var(--coral);color:#9B3346}
+body.adulte.pastel .adv.bon{color:#3C9B7C}
+body.adulte.pastel .adg-b{background:#FFE0EE}
+body.adulte.pastel .adg-b i{background:var(--cyan)}
+body.adulte.pastel .tcard{background:#FFF;border:2px solid var(--edge);color:#4C3742}
+body.adulte.pastel .speak{background:var(--cyan);color:#FFF}
+body.adulte.pastel .note,body.adulte.pastel .adq,body.adulte.pastel .adpq{color:#9B7B8A}
+#adMasc{display:none;text-align:center;margin:2px 0 14px}
+body.adulte.pastel #adMasc{display:block}
+#adMasc svg{width:104px;height:104px;animation:flot 2.6s infinite alternate ease-in-out}
+#adMasc .bon{font-size:13px;color:#B98AA0;margin-top:2px}
+@keyframes flot{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+@media (prefers-reduced-motion:reduce){#adMasc svg{animation:none}}
+
 /* ========== PROFIL ADULTE : habillage sobre ==========
    Mêmes variables, valeurs différentes : toute l'application suit,
    sans qu'aucun composant ait à connaître le thème. */
@@ -278,6 +335,12 @@ body.adulte .cta:active,body.adulte .opt:active{transform:none;opacity:.82}
 .adauto .cta{flex:1;margin:0}
 #adJeu .speak.mini{margin:0 0 0 8px;width:26px;height:26px;min-width:26px;font-size:12px;
   border-radius:50%;box-shadow:none;vertical-align:-6px}
+
+.adx-fort{border-color:var(--cyan)}
+.adx-fort .adx-e{color:var(--amber)}
+.adsec{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);
+  margin:20px 0 9px;font-weight:700}
+.opt-l{text-align:left;line-height:1.45;font-size:15px;font-weight:600}
 
 /* le carnet */
 .cn{border:1px solid var(--edge);border-radius:10px;padding:13px 15px;margin-bottom:9px;
@@ -525,6 +588,30 @@ body.adulte .cta:active,body.adulte .opt:active{transform:none;opacity:.82}
   <div id="goalBox" class="goal"></div>
   <div id="sessBox"></div>
   <div class="players" id="players"></div>
+  <div id="adMasc" aria-hidden="true">
+    <svg viewBox="0 0 120 120">
+      <ellipse cx="60" cy="108" rx="30" ry="5" fill="#00000010"/>
+      <path d="M30 44c-5-13-2-22 4-21s11 9 12 16z" fill="#FFC9DE"/>
+      <path d="M90 44c5-13 2-22-4-21s-11 9-12 16z" fill="#FFC9DE"/>
+      <path d="M33 42c-3-8-1-13 2-12s6 5 7 9z" fill="#FFA8C8"/>
+      <path d="M87 42c3-8 1-13-2-12s-6 5-7 9z" fill="#FFA8C8"/>
+      <ellipse cx="60" cy="66" rx="36" ry="33" fill="#FFF0F6" stroke="#F4C8DC" stroke-width="3"/>
+      <ellipse cx="60" cy="74" rx="26" ry="20" fill="#FFF8FB"/>
+      <path d="M40 62q5 6 10 0" stroke="#5A4350" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+      <path d="M70 62q5 6 10 0" stroke="#5A4350" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="36" cy="74" rx="7" ry="4.5" fill="#FFB3CE" opacity=".8"/>
+      <ellipse cx="84" cy="74" rx="7" ry="4.5" fill="#FFB3CE" opacity=".8"/>
+      <path d="M55 74q5 5 10 0" stroke="#5A4350" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <g transform="translate(88,40) rotate(18)">
+        <g fill="#FFF6D8">
+          <ellipse cx="0" cy="-8" rx="4.4" ry="6"/><ellipse cx="0" cy="8" rx="4.4" ry="6"/>
+          <ellipse cx="-8" cy="0" rx="6" ry="4.4"/><ellipse cx="8" cy="0" rx="6" ry="4.4"/>
+        </g>
+        <circle cx="0" cy="0" r="3.6" fill="#F2C14E"/>
+      </g>
+    </svg>
+    <div class="bon" id="adBon"></div>
+  </div>
   <div id="adGoal"></div>
   <div id="adBox"></div>
   <p id="modesNote" class="note" style="display:none"></p>
@@ -1371,6 +1458,7 @@ function mastered(p){return pool(p).filter(w=>box(p,w)>=3).length}
 function masteredS(p){return sents(p).filter(w=>box(p,w)>=3).length}
 
 function grade(p,w,ok){
+  if((p.level|0)===3) adCompte(p);
   const s=p.srs[w.en]||{b:0,d:0};
   s.b=ok?Math.min(4,s.b+1):0;
   s.d=today()+STEPS[s.b];
@@ -1462,12 +1550,14 @@ function renderHome(){
 
   const ad = estAdulte(me());
   document.body.classList.toggle('adulte', ad);
+  document.body.classList.toggle('pastel', ad && S.get('adTheme','pastel')==='pastel');
   for(const [id,v] of [['goalBox',!ad],['sessBox',!ad],['modes',!ad],['gaugeBox',!ad],
+                       ['modesNote',false],
                        ['arcBox',!ad],['ileBox',!ad],['adBox',ad],['adGoal',ad]]){
     const e=document.getElementById(id);
     if(e) e.style.display = v ? '' : 'none';
   }
-  if(ad){ renderAdulte(); }
+  if(ad){ renderAdulte(); }           /* la note du verrou reste masquée */
   else { renderGoal(); renderSess(); renderModes(); renderArc(); renderIle(); }
 
   const msg=document.getElementById('homeMsg');
@@ -4880,7 +4970,13 @@ const AD_EXOS = {
   refo:  {k:'dxrefo',  t:'Reformuler',    e:'↻',
           d:"Récris plus simplement, puis compare."},
   theme: {k:'dxtheme', t:'Thème',         e:'⇄',
-          d:"Du français vers l'anglais, puis compare."}
+          d:"Du français vers l'anglais, puis compare."},
+  vf:    {k:'dxvf',    t:'Vrai ou faux',  e:'±',
+          d:"Cette phrase est-elle correcte ? Deux boutons, rien à écrire."},
+  intrus:{k:'dxintrus',t:"L'intrus",      e:'✂',
+          d:"Trois tournures justes, une qui n'existe pas."},
+  reg:   {k:'dxregistre',t:'Registre',    e:'☲',
+          d:"Même idée, trois formulations : laquelle convient ici ?"}
 };
 
 function adLot(type){ return WORDS[AD_EXOS[type].k] || []; }
@@ -4912,33 +5008,69 @@ function renderAdGoal(){
     </div>`;
 }
 
-function adCompte(p, juste){
-  const s=adSem(p);
-  s.fait++;
-  if(juste) p.stars=(p.stars||0)+1;
-  save();
-}
+/* Tout item travaillé compte, y compris dans les jeux rapides qui
+   réemploient les moteurs des enfants : le crochet est posé dans grade(). */
+function adCompte(p){ adSem(p).fait++; }
 
 /* ---------------- l'accueil adulte ---------------- */
+/* les moteurs des enfants, réemployés tels quels avec son vocabulaire */
+const AD_JEUX = [
+  {m:'quiz',   t:'Traduire',   e:'◇', d:'Quatre propositions, à ton rythme'},
+  {m:'listen', t:'Oreille',    e:'♪', d:'Écoute et reconnais'},
+  {m:'chrono', t:'Chrono',     e:'◷', d:'Un maximum en soixante secondes'},
+  {m:'pairs',  t:'Paires',     e:'⁘', d:'Relie les deux langues'},
+  {m:'build',  t:'Remettre en ordre', e:'⋯', d:'Reconstitue la phrase mot à mot'},
+  {m:'repeat', t:'Prononcer',  e:'◉', d:'Écoute, enregistre-toi, compare'}
+];
+
 function renderAdulte(){
   const p=me(), el=document.getElementById('adBox');
   if(!el) return;
-  el.innerHTML = Object.entries(AD_EXOS).map(([id,x])=>{
-    const lot=adLot(id);
-    const acquis=lot.filter(it=>box(p,{en:adCle(id,it)})>=3).length;
-    return `<button class="adx" data-adx="${id}">
+  const tuile=(id,x,n)=>`<button class="adx" data-adx="${id}">
       <span class="adx-e">${x.e}</span>
-      <span class="adx-t"><b>${x.t}</b><small>${esc(x.d)}</small></span>
-      <span class="adx-n">${acquis}/${lot.length}</span></button>`;
-  }).join('')
-  + `<button class="adx" data-adx="carnet">
-       <span class="adx-e">✦</span>
-       <span class="adx-t"><b>Mon carnet</b><small>Les règles sur lesquelles tu as buté</small></span>
-       <span class="adx-n">${(p.carnet||[]).length}</span></button>`;
+      <span class="adx-t"><b>${esc(x.t)}</b><small>${esc(x.d)}</small></span>
+      <span class="adx-n">${n}</span></button>`;
+
+  el.innerHTML =
+    `<button class="adx adx-fort" data-adx="alea">
+       <span class="adx-e">✶</span>
+       <span class="adx-t"><b>Exercice mêlé</b><small>Tous les formats dans la même série,
+         tirés au hasard</small></span>
+       <span class="adx-n">12</span></button>`
+  + `<p class="adsec">Travailler en profondeur</p>`
+  + Object.entries(AD_EXOS).map(([id,x])=>{
+      const lot=adLot(id);
+      const acquis=lot.filter(it=>box(p,{en:adCle(id,it)})>=3).length;
+      return tuile(id,x,acquis+'/'+lot.length);
+    }).join('')
+  + `<p class="adsec">Formats rapides</p>`
+  + AD_JEUX.map(j=>tuile('jeu:'+j.m,j,'')).join('')
+  + `<p class="adsec">Suivi</p>`
+  + tuile('carnet',{e:'✦',t:'Mon carnet',
+      d:'Les règles sur lesquelles tu as buté'},(p.carnet||[]).length);
+
   el.querySelectorAll('[data-adx]').forEach(b=>{
     b.onclick=()=>{ unlockAudio(); markAct();
-      b.dataset.adx==='carnet' ? openCarnet() : adStart(b.dataset.adx); };
+      const v=b.dataset.adx;
+      if(v==='carnet') return openCarnet();
+      if(v.startsWith('jeu:')){
+        const m=v.slice(4);
+        return m==='repeat' ? openRepeat() : start(m);
+      }
+      adStart(v);
+    };
   });
+  const bon=document.getElementById('adBon');
+  if(bon){
+    const sm=adSem(p), c=adCible(p);
+    const mots=["Un petit quart d'heure et c'est gagné.",
+                "Chaque faute repérée est une faute en moins.",
+                "Le plus dur, c'est de commencer.",
+                "Tu avances, même les jours où ça ne se voit pas."];
+    bon.textContent = sm.fait>=c ? 'Objectif de la semaine atteint. Bravo.'
+      : sm.fait===0 ? mots[today()%mots.length]
+      : sm.fait+' exercices cette semaine, déjà.';
+  }
   renderAdGoal();
 }
 
@@ -4946,11 +5078,25 @@ function renderAdulte(){
 const AD_SERIE = 8;
 
 function adStart(type){
-  const p=me(), lot=adLot(type);
-  if(!lot.length) return;
-  /* même file que pour les enfants : ce qui est dû, puis du neuf */
-  const faux = lot.map(it=>({...it, en:adCle(type,it), _it:it}));
-  const q = queue(p, Math.min(AD_SERIE, faux.length), faux);
+  const p=me();
+  let q;
+  if(type==='alea'){
+    /* on mêle tous les formats : la file est tirée type par type,
+       puis rebattue, pour que chacun soit représenté */
+    const types=Object.keys(AD_EXOS).filter(t=>adLot(t).length);
+    let tout=[];
+    for(const t of types){
+      const lot=adLot(t).map(it=>({...it, en:adCle(t,it), _it:it, _t:t}));
+      tout=tout.concat(queue(p, Math.min(3, lot.length), lot));
+    }
+    q = shuffle(tout).slice(0, AD_SERIE+4);
+  }else{
+    const lot=adLot(type);
+    if(!lot.length) return;
+    const faux=lot.map(it=>({...it, en:adCle(type,it), _it:it, _t:type}));
+    q = queue(p, Math.min(AD_SERIE, faux.length), faux);
+  }
+  if(!q.length) return;
   AD = { type, q, i:0, ok:0, t0:Date.now() };
   show('s-ad');
   adEtape();
@@ -4962,14 +5108,17 @@ function adQuit(){
   renderHome(); show('s-home');
 }
 
+const AD_REND = {corr:adCorr, mot:adQcm, coll:adQcm, refo:adLibre, theme:adLibre,
+                 vf:adVF, intrus:adIntrus, reg:adRegistre};
+
 function adEtape(){
   if(!AD) return;
   if(AD.i >= AD.q.length) return adFinSerie();
-  const x=AD_EXOS[AD.type], it=AD.q[AD.i]._it;
-  document.getElementById('adTitre').textContent=x.t;
+  const cur=AD.q[AD.i], t=cur._t, it=cur._it;
+  document.getElementById('adTitre').textContent =
+    AD.type==='alea' ? 'Mêlé · '+AD_EXOS[t].t : AD_EXOS[t].t;
   document.getElementById('adPas').textContent=(AD.i+1)+' / '+AD.q.length;
-  const box_=document.getElementById('adJeu');
-  ({corr:adCorr, mot:adQcm, coll:adQcm, refo:adLibre, theme:adLibre})[AD.type](box_, it);
+  AD_REND[t](document.getElementById('adJeu'), it);
 }
 
 /* --- Corriger : on récrit la phrase --- */
@@ -5054,6 +5203,66 @@ function adLibre(box_, it){
   };
 }
 
+/* --- Vrai ou faux : deux boutons, rien à écrire --- */
+function adVF(box_, it){
+  box_.innerHTML=`
+    <p class="adq">Cette phrase est-elle correcte ?</p>
+    <div class="adf">${esc(it.s)}</div>
+    <div class="adauto">
+      <button class="cta ghost" id="vfNon">Incorrecte</button>
+      <button class="cta" id="vfOui">Correcte</button>
+    </div>`;
+  const rep_=(dit)=>{
+    const juste = (dit?1:0) === (it.v?1:0);
+    adVerdict(juste, it.en, it.v
+      ? "Cette phrase était bien correcte."
+      : (it.fr||''), it.v ? null : it.s);
+  };
+  document.getElementById('vfOui').onclick=()=>rep_(true);
+  document.getElementById('vfNon').onclick=()=>rep_(false);
+}
+
+/* --- L'intrus : laquelle de ces tournures n'existe pas ? --- */
+function adIntrus(box_, it){
+  const opts=shuffle(it.o.map((t,k)=>({t,k})));
+  box_.innerHTML=`
+    <p class="adq">Trois de ces tournures sont justes. Laquelle ne se dit pas ?</p>
+    <div class="opts">${opts.map(o=>
+      `<button class="opt" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>`;
+  let fini=false;
+  box_.querySelector('.opts').onclick=e=>{
+    const b=e.target.closest('.opt'); if(!b||fini) return;
+    fini=true;
+    const juste = +b.dataset.k === it.a;
+    box_.querySelectorAll('.opt').forEach(x=>{
+      x.disabled=true;
+      if(+x.dataset.k===it.a) x.classList.add(juste?'good':'bad');
+    });
+    setTimeout(()=>adVerdict(juste, it.en, it.fr), juste?420:900);
+  };
+}
+
+/* --- Registre : la même idée, trois tons --- */
+function adRegistre(box_, it){
+  const opts=shuffle(it.o.map((t,k)=>({t,k})));
+  box_.innerHTML=`
+    <p class="adq">${esc(it.ctx)}</p>
+    <div class="opts">${opts.map(o=>
+      `<button class="opt opt-l" data-k="${o.k}">${esc(o.t)}</button>`).join('')}</div>`;
+  let fini=false;
+  box_.querySelector('.opts').onclick=e=>{
+    const b=e.target.closest('.opt'); if(!b||fini) return;
+    fini=true;
+    const juste = +b.dataset.k === it.a;
+    box_.querySelectorAll('.opt').forEach(x=>{
+      x.disabled=true;
+      if(+x.dataset.k===it.a) x.classList.add('good');
+      else if(x===b) x.classList.add('bad');
+    });
+    setTimeout(()=>adVerdict(juste, it.en, it.fr), juste?500:1000);
+  };
+}
+
 function adVerdict(juste, modele, pourquoi, dit){
   const box_=document.getElementById('adJeu');
   const it=AD.q[AD.i]._it;
@@ -5073,9 +5282,8 @@ function adVerdict(juste, modele, pourquoi, dit){
 
 function adSuite(juste, it){
   const p=me();
-  grade(p, {en:adCle(AD.type,it)}, juste);
-  adCompte(p, juste);
-  if(juste) AD.ok++;
+  grade(p, {en:adCle(AD.q[AD.i]._t, it)}, juste);
+  if(juste){ AD.ok++; p.stars=(p.stars||0)+1; save(); }
   AD.i++;
   adEtape();
 }
@@ -5288,13 +5496,20 @@ function renderSettings(){
   document.querySelectorAll('[data-lv]').forEach(sel=>sel.onchange=()=>{
     P[+sel.dataset.lv].level=+sel.value;save();});
 
-  const g=S.get('goalMin',15), libre=S.get('noLock',false);
+  const g=S.get('goalMin',15), libre=S.get('noLock',false), hab=S.get('adTheme','pastel');
   document.getElementById('goalForm').innerHTML=`
     <div class="field">
       <label>Objectif de travail quotidien</label>
       <select id="goalSel">${[5,10,15,20,30].map(m=>
         `<option value="${m}"${m==g?' selected':''}>${m} minutes de travail actif</option>`).join('')}</select>
     </div>
+    ${P.some(x=>(x.level|0)===3) ? `<div class="field">
+      <label>Habillage du profil adulte</label>
+      <select id="habSel">
+        <option value="pastel"${hab==='pastel'?' selected':''}>Pastel</option>
+        <option value="sobre"${hab==='sobre'?' selected':''}>Sobre</option>
+      </select>
+    </div>` : ''}
     <div class="field">
       <label>Exercices libres et salle de jeux</label>
       <select id="lockSel">
@@ -5304,6 +5519,8 @@ function renderSettings(){
     </div>`;
   document.getElementById('goalSel').onchange=e=>{S.set('goalMin',+e.target.value);renderHome()};
   document.getElementById('lockSel').onchange=e=>{S.set('noLock',e.target.value==='1');renderHome()};
+  const hs=document.getElementById('habSel');
+  if(hs) hs.onchange=e=>{ S.set('adTheme',e.target.value); renderHome(); };
 
   const nw=(WORDS['1']||[]).length+(WORDS['2']||[]).length;
   const ns=(WORDS['p1']||[]).length+(WORDS['p2']||[]).length;

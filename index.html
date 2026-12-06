@@ -220,6 +220,36 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
 .prop{opacity:0;transform-box:fill-box;transform-origin:center bottom;
   transform:scale(.4) translateY(10px);transition:opacity .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
 .prop.on{opacity:1;transform:scale(1) translateY(0)}
+/* --- conversations --- */
+#cvScene{max-width:360px;margin:0 auto 12px;border-radius:16px;overflow:hidden;
+  border:3px solid var(--edge);background:#2E6E96}
+#cvScene svg{display:block;width:100%;aspect-ratio:400/196}
+#cvFil{max-height:calc(100vh - 470px);min-height:120px;overflow-y:auto;padding:4px 2px;
+  display:flex;flex-direction:column;gap:9px;-webkit-overflow-scrolling:touch}
+.chm{max-width:88%;padding:10px 13px;border-radius:15px;font-size:15.5px;line-height:1.4;
+  font-weight:600;word-wrap:break-word}
+.chm.assistant{align-self:flex-start;background:var(--panel);border:2px solid var(--edge);
+  color:var(--cream);border-bottom-left-radius:5px}
+.chm.user{align-self:flex-end;background:#1E4E6B;border:2px solid #2E6E96;
+  color:var(--cream);border-bottom-right-radius:5px}
+.chm .qui{display:block;font-size:11px;font-weight:800;color:var(--amber);
+  letter-spacing:.04em;margin-bottom:3px}
+.chm .tr{display:block;font-size:12.5px;font-weight:600;color:var(--dim);margin-top:3px}
+.chm .speak.mini{margin:0 0 0 6px;width:25px;height:25px;min-width:25px;font-size:12px;
+  border-radius:50%;box-shadow:0 2px 0 #1FA396;vertical-align:-6px}
+.chm .speak.mini:active{transform:translateY(2px);box-shadow:0 0 0 #1FA396}
+#cvOpts{display:grid;gap:9px;margin-top:13px}
+.cvo{text-align:left;border-radius:15px;border:3px solid var(--edge);background:var(--panel);
+  color:var(--cream);font-family:var(--round);padding:12px 14px;box-shadow:0 4px 0 #130B33;
+  transition:transform .07s,box-shadow .07s}
+.cvo:active{transform:translateY(3px);box-shadow:0 1px 0 #130B33;border-color:var(--cyan)}
+.cvo-en{display:block;font-size:16px;font-weight:800}
+.cvo-fr{display:block;font-size:12.5px;font-weight:600;color:var(--dim);margin-top:3px}
+.bilan{text-align:left;margin-top:12px;display:grid;gap:9px}
+.bl{border-left:4px solid var(--amber);padding-left:11px}
+.bl-dit{font-size:14.5px;font-weight:700;color:var(--coral)}
+.bl-pq{font-size:13px;color:var(--dim);margin-top:2px}
+
 /* mouvements de fond des décors */
 .sway{transform-box:fill-box;transform-origin:center top;
   animation:sway 3.6s infinite alternate ease-in-out}
@@ -453,6 +483,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
     <button class="mode m8" data-mode="talk">
       <span class="em">🎬</span><span><b>Scènes animées</b><small>Onze lieux, deux accents, une question à la fin</small></span></button>
 
+    <button class="mode m6" data-mode="conv">
+      <span class="em">💬</span><span><b>Conversations</b><small>À toi de choisir quoi répondre — ça tourne différemment à chaque fois</small></span></button>
+
     <p class="seclabel">À deux</p>
     <button class="mode m5" data-mode="duel">
       <span class="em">⚔️</span><span><b>Duel</b><small>Un contre un sur le même téléphone</small></span></button>
@@ -606,6 +639,16 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;font-f
 <div class="overlay" id="djAsk"></div>
 <div class="overlay" id="djEnd"></div>
 <div class="overlay" id="rnEnd"></div>
+
+<!-- ================= CONVERSATIONS ================= -->
+<section class="screen" id="s-conv">
+  <div class="bar">
+    <button class="icon-btn" id="cvQuit" aria-label="Quitter">✕</button>
+    <div class="brand" id="cvTitre" style="font-size:16px">Conversations</div>
+    <div style="width:40px"></div>
+  </div>
+  <div id="cvBox"></div>
+</section>
 
 <!-- ================= RÉGLAGES ================= -->
 <section class="screen" id="s-set">
@@ -1286,7 +1329,7 @@ function distractors(p,w,k,field){
 /* ========================================================= */
 /* Navigation                                                */
 /* ========================================================= */
-const screens=['s-home','s-game','s-end','s-set','s-pick','s-dial','s-arcade','s-rep','s-ile','s-games','s-dj','s-rn'];
+const screens=['s-home','s-game','s-end','s-set','s-pick','s-dial','s-arcade','s-rep','s-ile','s-games','s-dj','s-rn','s-conv'];
 function show(id){
   screens.forEach(s=>document.getElementById(s).classList.toggle('on',s===id));
   window.scrollTo(0,0);
@@ -1339,6 +1382,7 @@ document.getElementById('modes').onclick=e=>{
     toastCourt(`Fais d'abord <b>Mes ${min} minutes</b>.`);
     return;
   }
+  if(b.dataset.mode==='conv')return openConv();
   if(b.dataset.mode==='talk')return openPick();
   if(b.dataset.mode==='repeat')return openRepeat();
   start(b.dataset.mode);
@@ -2887,7 +2931,8 @@ const BLOCS = [
   {m:'repeat', n:3, t:'Répéter',    e:'🎤'},
   {m:'pairs',  n:5, t:'Paires',     e:'🧩'},
   {m:'dictee', n:3, t:'Dictée',     e:'🎧'},
-  {m:'dial',   n:1, t:'Dialogue',   e:'🎬'}
+  {m:'dial',   n:1, t:'Dialogue',   e:'🎬'},
+  {m:'conv',   n:1, t:'Conversation',e:'💬'}
 ];
 
 function startSession(){
@@ -2926,6 +2971,7 @@ function sessCarton(b, premier){
 function sessLance(b){
   if(!SESS) return;
   if(b.m === 'repeat') return openRepeat(b.n);
+  if(b.m === 'conv')   return convSession();
   if(b.m === 'dial'){
     const l = dials(me());
     if(!l.length) return sessNext();
@@ -4553,12 +4599,167 @@ function rnDecor(g,d){
   }
 }
 
+/* ========================================================= */
+/* CONVERSATIONS — l'enfant choisit sa réplique à chaque pas. */
+/* Tout est écrit d'avance : rien ne part sur le réseau, et   */
+/* ça marche hors ligne comme le reste de l'application.      */
+/* Les chemins se séparent, donc deux passages diffèrent.     */
+/* ========================================================= */
+
+let CV = null;
+
+/* clé « dc » : l'ancien générateur de voix y cherche une liste « lines »,
+   fournie avec le fichier, et fabrique les sons sans modification. */
+function convs(p){ return WORDS['dc'+(p.level|0)] || WORDS.dc1 || []; }
+
+function openConv(){
+  const p=me();
+  CV=null;
+  const l=convs(p);
+  if(!l.length){ renderHome(); show('s-home'); return; }
+  document.getElementById('cvTitre').textContent='Conversations';
+  document.getElementById('cvBox').innerHTML=
+    `<p class="note" style="margin:0 0 12px">Choisis une situation. À toi de décider
+      quoi répondre — selon tes choix, ça ne se passe pas pareil.</p>
+     <div class="cards" id="cvCards">${l.map(c=>{
+       const b=box(p,{en:'#'+c.id});
+       return `<button class="card" data-cv="${c.id}">
+         <span class="em">${(PLACES[c.place]||{}).emo||'💬'}</span>
+         <span><b>${esc(c.title)}</b><small>${esc((PLACES[c.place]||{}).label||'')}
+           · avec ${esc(NAMES[c.who]||'')}${b?' · déjà fait '+b+'×':''}</small></span></button>`;
+     }).join('')}</div>`;
+  document.querySelectorAll('#cvBox [data-cv]').forEach(b=>{
+    b.onclick=()=>{ unlockAudio(); markAct();
+      const c=l.find(x=>x.id===b.dataset.cv); if(c) convStart(c); };
+  });
+  show('s-conv');
+}
+
+function closeConv(){
+  CV=null;
+  document.getElementById('toast').classList.remove('on');
+  renderHome(); show('s-home');
+}
+
+function convStart(c){
+  CV={ c, k:c.start, pris:[], fini:false, sess:!!SESS };
+  const pl=PLACES[c.place]||{bg:'',fg:'',at:[[110,244,1],[290,246,1.1]]};
+  document.getElementById('cvTitre').textContent=c.title;
+  document.getElementById('cvBox').innerHTML=`
+    <div id="cvScene"><svg viewBox="0 84 400 196" preserveAspectRatio="xMidYMax slice"
+      aria-hidden="true">${pl.bg}
+      <g class="person" transform="translate(${pl.at[1][0]},${pl.at[1][1]}) scale(${pl.at[1][2]})">
+        ${CAST[c.who]||''}</g>${pl.fg||''}</svg></div>
+    <div id="cvFil" aria-live="polite"></div>
+    <div id="cvOpts"></div>`;
+  convEtape();
+}
+
+function convBulle(role, texte, fr){
+  const fil=document.getElementById('cvFil');
+  if(!fil) return;
+  const d=document.createElement('div');
+  d.className='chm '+role;
+  d.innerHTML = (role==='assistant'
+      ? `<span class="qui">${esc(NAMES[CV.c.who]||'')}</span>` : '')
+    + esc(texte)
+    + ` <button class="speak mini" aria-label="Écouter">🔊</button>`
+    + (fr ? `<span class="tr">${esc(fr)}</span>` : '');
+  fil.appendChild(d);
+  fil.scrollTop=fil.scrollHeight;
+  d.querySelector('.speak').onclick=()=>say(texte, CV.c.v);
+}
+
+function convEtape(){
+  if(!CV) return;
+  const e=CV.c.n[CV.k];
+  if(!e){ convFin(); return; }
+  convBulle('assistant', e.say);
+  say(e.say, CV.c.v);
+  const box_=document.getElementById('cvOpts');
+  if(e.end){ box_.innerHTML=''; setTimeout(convFin, 900); return; }
+
+  box_.innerHTML = shuffle(e.o.slice()).map((o,i)=>
+    `<button class="cvo" data-i="${esc(o.en)}">
+       <span class="cvo-en">${esc(o.en)}</span>
+       <span class="cvo-fr">${esc(o.fr)}</span></button>`).join('');
+  box_.querySelectorAll('.cvo').forEach(b=>{
+    b.onclick=()=>{
+      const o=e.o.find(x=>x.en===b.dataset.i);
+      if(!o || CV.fini) return;
+      markAct();
+      box_.innerHTML='';
+      convBulle('user', o.en, o.fr);
+      say(o.en, CV.c.v);
+      CV.pris.push(o);
+      if(o.bon) sfxGood();
+      CV.k=o.go;
+      setTimeout(convEtape, 1100);
+    };
+  });
+}
+
+function convFin(){
+  if(!CV || CV.fini) return;
+  CV.fini=true;
+  const p=me(), c=CV.c;
+  const e=c.n[CV.k]||{};
+  const justes=CV.pris.filter(o=>o.bon).length;
+  const total=CV.pris.length;
+  const revoir=CV.pris.filter(o=>o.note);
+
+  /* une conversation suivie compte comme un item révisé */
+  grade(p, {en:'#'+c.id}, justes >= Math.ceil(total*0.6));
+  p.stars=(p.stars||0)+justes;
+  touchStreak(p); save();
+
+  const v=document.getElementById('toast');
+  v.innerHTML=`<div class="tcard" style="max-width:340px">
+      <div class="tem">${justes===total?'🏆':'💬'}</div>
+      <b>${esc(e.end||'Conversation terminée.')}</b>
+      <p style="margin:8px 0 0">${justes} tournure${justes>1?'s':''} naturelle${justes>1?'s':''}
+         sur ${total}</p>
+      ${revoir.length?`<div class="bilan">${revoir.map(o=>`
+        <div class="bl">
+          <div class="bl-dit">${esc(o.en)}</div>
+          <div class="bl-pq">${esc(o.note)}</div>
+        </div>`).join('')}</div>`:
+        `<p style="margin:8px 0 0;color:var(--cyan);font-weight:700">
+           Tu as choisi la bonne tournure à chaque fois.</p>`}
+      <button class="cta" id="cvAgain">Reprendre autrement</button>
+      <button class="cta ghost" id="cvBack">${CV.sess?'Continuer la séance':'Retour'}</button>
+    </div>`;
+  v.classList.add('on');
+  const sess=CV.sess;
+  document.getElementById('cvAgain').onclick=()=>{ v.classList.remove('on'); convStart(c); };
+  document.getElementById('cvBack').onclick=()=>{
+    v.classList.remove('on'); CV=null;
+    if(sess && SESS) sessNext();
+    else { renderHome(); show('s-home'); }
+  };
+}
+
+/* lancée depuis « Mes N minutes » : une situation encore peu vue */
+function convSession(){
+  const p=me(), l=convs(p);
+  if(!l.length) return sessNext();
+  const neuves=l.filter(c=>box(p,{en:'#'+c.id})<1);
+  const pool_=neuves.length?neuves:l;
+  const c=pool_[Math.floor(Math.random()*pool_.length)];
+  CV=null;
+  document.getElementById('cvBox').innerHTML='';
+  show('s-conv');
+  convStart(c);
+  CV.sess=true;
+}
+
 document.getElementById('arcQuit').onclick=closeArcade;
 document.getElementById('repQuit').onclick=closeRepeat;
 document.getElementById('ileQuit').onclick=closeIle;
 document.getElementById('gmQuit').onclick=()=>{ renderHome(); show('s-home'); };
 document.getElementById('djQuit').onclick=closeDj;
 document.getElementById('rnQuit').onclick=closeRn;
+document.getElementById('cvQuit').onclick=closeConv;
 document.getElementById('repListen').onclick=()=>{ if(RP)say(RP.q[RP.i].en); };
 (function(){
   const m=document.getElementById('micBtn');

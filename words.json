@@ -13987,5 +13987,1792 @@
     "why": "« For four generations. » — « for » + durée avec le present perfect."
    }
   }
+ ],
+ "c1": [
+  {
+   "id": "c1a",
+   "place": "food",
+   "who": "rose",
+   "v": "gb",
+   "title": "Faire une course",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Good morning! What would you like today?",
+     "o": [
+      {
+       "en": "Two apples, please.",
+       "fr": "Deux pommes, s'il vous plaît.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Apples.",
+       "fr": "Des pommes.",
+       "go": "b",
+       "note": "On ajoute « please » : c'est la politesse de base en anglais."
+      },
+      {
+       "en": "I am looking, thank you.",
+       "fr": "Je regarde, merci.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Of course. Take your time.",
+     "o": [
+      {
+       "en": "I would like some bread.",
+       "fr": "Je voudrais du pain.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I want bread.",
+       "fr": "Je veux du pain.",
+       "go": "b",
+       "note": "« I would like » est plus poli que « I want »."
+      },
+      {
+       "en": "Where is the milk?",
+       "fr": "Où est le lait ?",
+       "go": "m",
+       "bon": 1
+      }
+     ]
+    },
+    "m": {
+     "say": "The milk is over there, next to the eggs.",
+     "o": [
+      {
+       "en": "Thank you very much.",
+       "fr": "Merci beaucoup.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Okay.",
+       "fr": "D'accord.",
+       "go": "b",
+       "note": "Un simple « thank you » fait toute la différence."
+      }
+     ]
+    },
+    "b": {
+     "say": "Here you are. Anything else?",
+     "o": [
+      {
+       "en": "No, thank you. How much is it?",
+       "fr": "Non merci. Combien ça coûte ?",
+       "go": "p",
+       "bon": 1
+      },
+      {
+       "en": "How much?",
+       "fr": "Combien ?",
+       "go": "p",
+       "note": "La question complète : « How much is it? »"
+      },
+      {
+       "en": "Yes, a cake, please.",
+       "fr": "Oui, un gâteau, s'il vous plaît.",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "A chocolate cake? It is very good.",
+     "o": [
+      {
+       "en": "Yes, please. How much is it?",
+       "fr": "Oui, s'il vous plaît. Combien ça coûte ?",
+       "go": "p",
+       "bon": 1
+      },
+      {
+       "en": "No, a small one.",
+       "fr": "Non, un petit.",
+       "go": "p",
+       "bon": 1
+      }
+     ]
+    },
+    "p": {
+     "say": "That is four euros, please.",
+     "o": [
+      {
+       "en": "Here you are.",
+       "fr": "Voilà.",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "I only have three euros.",
+       "fr": "Je n'ai que trois euros.",
+       "go": "y"
+      }
+     ]
+    },
+    "y": {
+     "say": "No problem. Take the bread, then.",
+     "o": [
+      {
+       "en": "Thank you. Goodbye!",
+       "fr": "Merci. Au revoir !",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "See you next time!",
+     "end": "Tu n'avais pas assez, et tu t'en es tiré avec le sourire."
+    },
+    "z": {
+     "say": "Thank you. Have a nice day!",
+     "end": "Tu as fait ta course et tu es resté poli du début à la fin."
+    }
+   }
+  },
+  {
+   "id": "c1b",
+   "place": "school",
+   "who": "hall",
+   "v": "gb",
+   "title": "Le premier jour",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Hello! You are new here. What is your name?",
+     "o": [
+      {
+       "en": "My name is Alex. Nice to meet you.",
+       "fr": "Je m'appelle Alex. Enchanté.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Alex.",
+       "fr": "Alex.",
+       "go": "b",
+       "note": "Une phrase complète : « My name is Alex. »"
+      },
+      {
+       "en": "Sorry, I do not understand.",
+       "fr": "Pardon, je ne comprends pas.",
+       "go": "s",
+       "bon": 1
+      }
+     ]
+    },
+    "s": {
+     "say": "No problem. What is your name?",
+     "o": [
+      {
+       "en": "My name is Alex.",
+       "fr": "Je m'appelle Alex.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "Welcome, Alex. How old are you?",
+     "o": [
+      {
+       "en": "I am nine years old.",
+       "fr": "J'ai neuf ans.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "I have nine years.",
+       "fr": "J'ai neuf ans.",
+       "go": "c",
+       "note": "En anglais on dit « I am nine », pas « I have nine »."
+      }
+     ]
+    },
+    "c": {
+     "say": "Good. Do you like school?",
+     "o": [
+      {
+       "en": "Yes, I like English.",
+       "fr": "Oui, j'aime l'anglais.",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "Not very much.",
+       "fr": "Pas beaucoup.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "I like the playground!",
+       "fr": "J'aime la cour !",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "d": {
+     "say": "Wonderful. What else do you like?",
+     "o": [
+      {
+       "en": "I like drawing and football.",
+       "fr": "J'aime dessiner et le football.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "Drawing.",
+       "fr": "Dessiner.",
+       "go": "f",
+       "note": "« I like drawing » : la phrase complète s'entend mieux."
+      }
+     ]
+    },
+    "e": {
+     "say": "That is all right. What do you like doing?",
+     "o": [
+      {
+       "en": "I like playing with my friends.",
+       "fr": "J'aime jouer avec mes amis.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "I like animals.",
+       "fr": "J'aime les animaux.",
+       "go": "f",
+       "bon": 1
+      }
+     ]
+    },
+    "f": {
+     "say": "Your classroom is upstairs, on the left.",
+     "o": [
+      {
+       "en": "Thank you. See you later!",
+       "fr": "Merci. À plus tard !",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "Can you say it again, please?",
+       "fr": "Pouvez-vous répéter, s'il vous plaît ?",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "Of course. Upstairs, and then on the left.",
+     "o": [
+      {
+       "en": "Thank you very much!",
+       "fr": "Merci beaucoup !",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Do not hesitate to ask. Have a good day!",
+     "end": "Tu as osé demander qu'on répète : c'est exactement ce qu'il faut faire."
+    },
+    "z": {
+     "say": "Have a good first day!",
+     "end": "Tu t'es présenté et tu as demandé ton chemin."
+    }
+   }
+  },
+  {
+   "id": "c1c",
+   "place": "park",
+   "who": "mia",
+   "v": "us",
+   "title": "Jouer au parc",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Hi! Do you want to play with us?",
+     "o": [
+      {
+       "en": "Yes, I would love to.",
+       "fr": "Oui, avec plaisir.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Yes.",
+       "fr": "Oui.",
+       "go": "b",
+       "note": "« Yes, I would love to » est bien plus chaleureux."
+      },
+      {
+       "en": "What are you playing?",
+       "fr": "À quoi jouez-vous ?",
+       "go": "q",
+       "bon": 1
+      }
+     ]
+    },
+    "q": {
+     "say": "We are playing football. Do you like it?",
+     "o": [
+      {
+       "en": "Yes, I play every Wednesday.",
+       "fr": "Oui, je joue tous les mercredis.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "No, but I can try.",
+       "fr": "Non, mais je peux essayer.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "Great! Can you run fast?",
+     "o": [
+      {
+       "en": "Yes, I am quite fast.",
+       "fr": "Oui, je suis plutôt rapide.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "No, I am very slow!",
+       "fr": "Non, je suis très lent !",
+       "go": "c",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "Oh no, it is starting to rain.",
+     "o": [
+      {
+       "en": "Let us go under the tree.",
+       "fr": "Allons sous l'arbre.",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "I do not care.",
+       "fr": "Je m'en fiche.",
+       "go": "d",
+       "note": "Un peu brusque : « I do not mind the rain » passe mieux."
+      },
+      {
+       "en": "I have an umbrella.",
+       "fr": "J'ai un parapluie.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "d": {
+     "say": "Good idea. Are you cold?",
+     "o": [
+      {
+       "en": "A little. Have you got a jumper?",
+       "fr": "Un peu. Tu as un pull ?",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "No, I am fine.",
+       "fr": "Non, ça va.",
+       "go": "f",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Lucky you! Can I come under it?",
+     "o": [
+      {
+       "en": "Of course, come here.",
+       "fr": "Bien sûr, viens.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "No.",
+       "fr": "Non.",
+       "go": "f",
+       "note": "Si tu dois refuser, adoucis : « Sorry, it is too small. »"
+      }
+     ]
+    },
+    "f": {
+     "say": "Look, the sun is back!",
+     "o": [
+      {
+       "en": "Let us play again!",
+       "fr": "Rejouons !",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "I have to go home now.",
+       "fr": "Je dois rentrer maintenant.",
+       "go": "y",
+       "bon": 1
+      }
+     ]
+    },
+    "y": {
+     "say": "All right. See you tomorrow!",
+     "end": "Tu as joué, puis tu es parti poliment."
+    },
+    "z": {
+     "say": "Come on, let us go!",
+     "end": "Tu t'es fait des amis au parc."
+    }
+   }
+  },
+  {
+   "id": "c1d",
+   "place": "doctor",
+   "who": "hall",
+   "v": "gb",
+   "title": "Chez le médecin",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Hello. Sit down. What is the matter?",
+     "o": [
+      {
+       "en": "My head hurts.",
+       "fr": "J'ai mal à la tête.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "My stomach hurts a lot.",
+       "fr": "J'ai très mal au ventre.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "I am very tired.",
+       "fr": "Je suis très fatigué.",
+       "go": "d",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "Since when?",
+     "o": [
+      {
+       "en": "Since this morning.",
+       "fr": "Depuis ce matin.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "Two days.",
+       "fr": "Deux jours.",
+       "go": "e",
+       "note": "« For two days » : « for » marque la durée."
+      }
+     ]
+    },
+    "c": {
+     "say": "Did you eat something strange?",
+     "o": [
+      {
+       "en": "I ate a lot of cake yesterday.",
+       "fr": "J'ai mangé beaucoup de gâteau hier.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "No, nothing special.",
+       "fr": "Non, rien de spécial.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "d": {
+     "say": "Do you sleep well at night?",
+     "o": [
+      {
+       "en": "No, I wake up very early.",
+       "fr": "Non, je me réveille très tôt.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "Yes, I sleep nine hours.",
+       "fr": "Oui, je dors neuf heures.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Let me take your temperature.",
+     "o": [
+      {
+       "en": "All right.",
+       "fr": "D'accord.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "Is it going to hurt?",
+       "fr": "Est-ce que ça va faire mal ?",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "Not at all. It takes one second.",
+     "o": [
+      {
+       "en": "Good. I am ready.",
+       "fr": "Bien. Je suis prêt.",
+       "go": "f",
+       "bon": 1
+      }
+     ]
+    },
+    "f": {
+     "say": "Nothing serious. Drink water and rest.",
+     "o": [
+      {
+       "en": "Can I go to school tomorrow?",
+       "fr": "Est-ce que je peux aller à l'école demain ?",
+       "go": "h",
+       "bon": 1
+      },
+      {
+       "en": "Thank you, doctor.",
+       "fr": "Merci, docteur.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "h": {
+     "say": "Yes, if you feel better.",
+     "o": [
+      {
+       "en": "Thank you very much, doctor.",
+       "fr": "Merci beaucoup, docteur.",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Good. Off you go.",
+     "end": "Tu repars rassuré, et tu sais quand retourner en classe."
+    },
+    "z": {
+     "say": "Goodbye, and take care!",
+     "end": "Tu as su dire où tu avais mal."
+    }
+   }
+  },
+  {
+   "id": "c1e",
+   "place": "kitchen",
+   "who": "rose",
+   "v": "us",
+   "title": "Le petit-déjeuner",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Good morning! Did you sleep well?",
+     "o": [
+      {
+       "en": "Yes, very well, thank you.",
+       "fr": "Oui, très bien, merci.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "No, I had a bad dream.",
+       "fr": "Non, j'ai fait un mauvais rêve.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Oh dear. Do you want to tell me?",
+     "o": [
+      {
+       "en": "There was a big dog.",
+       "fr": "Il y avait un gros chien.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "No, it is all right now.",
+       "fr": "Non, ça va maintenant.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "What would you like for breakfast?",
+     "o": [
+      {
+       "en": "Some toast and jam, please.",
+       "fr": "Du pain grillé et de la confiture, s'il te plaît.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "Cereal, please.",
+       "fr": "Des céréales, s'il te plaît.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "I am not hungry.",
+       "fr": "Je n'ai pas faim.",
+       "go": "d"
+      }
+     ]
+    },
+    "d": {
+     "say": "You must eat something before school.",
+     "o": [
+      {
+       "en": "All right, just a banana.",
+       "fr": "D'accord, juste une banane.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "No.",
+       "fr": "Non.",
+       "go": "c",
+       "note": "Mieux vaut proposer autre chose que refuser tout court."
+      }
+     ]
+    },
+    "c": {
+     "say": "Here you are. Careful, it is hot.",
+     "o": [
+      {
+       "en": "Thank you. Can I have some juice?",
+       "fr": "Merci. Je peux avoir du jus ?",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "Give me juice.",
+       "fr": "Donne-moi du jus.",
+       "go": "e",
+       "note": "« Can I have…, please? » : on demande, on n'ordonne pas."
+      }
+     ]
+    },
+    "e": {
+     "say": "Of course. Have you got everything for school?",
+     "o": [
+      {
+       "en": "Yes, my bag is ready.",
+       "fr": "Oui, mon sac est prêt.",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "No, I cannot find my shoes!",
+       "fr": "Non, je ne trouve pas mes chaussures !",
+       "go": "f"
+      }
+     ]
+    },
+    "f": {
+     "say": "They are under your bed, I think.",
+     "o": [
+      {
+       "en": "You are right. Thank you!",
+       "fr": "Tu as raison. Merci !",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Quick, the bus is coming!",
+     "end": "Tu as retrouvé tes chaussures de justesse."
+    },
+    "z": {
+     "say": "Off you go. Have a good day!",
+     "end": "Tu as pris ton petit-déjeuner et tu es parti à l'heure."
+    }
+   }
+  },
+  {
+   "id": "c1f",
+   "place": "farm",
+   "who": "hall",
+   "v": "gb",
+   "title": "Une visite à la ferme",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Welcome to the farm! Do you like animals?",
+     "o": [
+      {
+       "en": "Yes, very much!",
+       "fr": "Oui, beaucoup !",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I am a little afraid of cows.",
+       "fr": "J'ai un peu peur des vaches.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Do not worry. Daisy is very gentle.",
+     "o": [
+      {
+       "en": "Can I touch her?",
+       "fr": "Est-ce que je peux la toucher ?",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I prefer to watch.",
+       "fr": "Je préfère regarder.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "Would you like to help me this morning?",
+     "o": [
+      {
+       "en": "Yes, what can I do?",
+       "fr": "Oui, que puis-je faire ?",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "Yes, I want.",
+       "fr": "Oui, je veux.",
+       "go": "c",
+       "note": "« I want » tout seul ne se dit pas : « Yes, I would like to. »"
+      }
+     ]
+    },
+    "c": {
+     "say": "Take this bucket to the hens, please.",
+     "o": [
+      {
+       "en": "Where are the hens?",
+       "fr": "Où sont les poules ?",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "All right, I am going.",
+       "fr": "D'accord, j'y vais.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "d": {
+     "say": "Behind the red barn, on the right.",
+     "o": [
+      {
+       "en": "Thank you, I will find them.",
+       "fr": "Merci, je vais les trouver.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Well done! Did you see anything?",
+     "o": [
+      {
+       "en": "Yes, there is an egg!",
+       "fr": "Oui, il y a un œuf !",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "No, nothing today.",
+       "fr": "Non, rien aujourd'hui.",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "f": {
+     "say": "Keep it. It is yours.",
+     "o": [
+      {
+       "en": "Thank you! Can I come back?",
+       "fr": "Merci ! Est-ce que je peux revenir ?",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "Thank you very much.",
+       "fr": "Merci beaucoup.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "Never mind. Come back tomorrow morning.",
+     "o": [
+      {
+       "en": "I will. Thank you!",
+       "fr": "Je reviendrai. Merci !",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "The hens will be ready for you.",
+     "end": "Pas d'œuf cette fois, mais tu es invité à revenir."
+    },
+    "z": {
+     "say": "You are always welcome here.",
+     "end": "Tu as aidé à la ferme et posé les bonnes questions."
+    }
+   }
+  }
+ ],
+ "c2": [
+  {
+   "id": "c2a",
+   "place": "station",
+   "who": "rose",
+   "v": "gb",
+   "title": "Le train est en retard",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Can I help you?",
+     "o": [
+      {
+       "en": "Yes, has the train to Nice been delayed?",
+       "fr": "Oui, le train pour Nice a-t-il été retardé ?",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "The train is late?",
+       "fr": "Le train est en retard ?",
+       "go": "b",
+       "note": "La question se construit : « Is the train late? »"
+      },
+      {
+       "en": "I think I have missed my train.",
+       "fr": "Je crois que j'ai raté mon train.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Which one were you taking?",
+     "o": [
+      {
+       "en": "The ten o'clock to Nice.",
+       "fr": "Celui de dix heures pour Nice.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "I am afraid it is forty minutes late.",
+     "o": [
+      {
+       "en": "That is annoying. I will miss my connection.",
+       "fr": "C'est embêtant. Je vais rater ma correspondance.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "It is not grave.",
+       "fr": "Ce n'est pas grave.",
+       "go": "d",
+       "note": "« Grave » est un faux ami : on dit « never mind » ou « it does not matter »."
+      },
+      {
+       "en": "Never mind, I am not in a hurry.",
+       "fr": "Ce n'est pas grave, je ne suis pas pressé.",
+       "go": "d",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "Let me check. Where are you going after Nice?",
+     "o": [
+      {
+       "en": "To Monaco. I am meeting my cousin.",
+       "fr": "À Monaco. Je retrouve mon cousin.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "Monaco.",
+       "fr": "Monaco.",
+       "go": "e",
+       "note": "Une phrase complète renseigne mieux ton interlocuteur."
+      }
+     ]
+    },
+    "d": {
+     "say": "Then you can wait in the café over there.",
+     "o": [
+      {
+       "en": "Good idea. Is there a toilet nearby?",
+       "fr": "Bonne idée. Y a-t-il des toilettes à proximité ?",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "Thank you. I will wait there.",
+       "fr": "Merci. Je vais attendre là-bas.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "There is another train at six. Shall I book it?",
+     "o": [
+      {
+       "en": "Yes, please. Would I pay extra?",
+       "fr": "Oui, s'il vous plaît. Devrais-je payer un supplément ?",
+       "go": "g",
+       "bon": 1
+      },
+      {
+       "en": "Yes. How much it costs?",
+       "fr": "Oui. Combien ça coûte ?",
+       "go": "g",
+       "note": "L'ordre des mots : « How much does it cost? »"
+      }
+     ]
+    },
+    "g": {
+     "say": "No, the delay is our fault. Here is your new ticket.",
+     "o": [
+      {
+       "en": "That is very kind of you.",
+       "fr": "C'est très aimable à vous.",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "Good.",
+       "fr": "Bien.",
+       "go": "z",
+       "note": "Un remerciement est attendu ici."
+      }
+     ]
+    },
+    "f": {
+     "say": "Yes, at the end of platform two.",
+     "o": [
+      {
+       "en": "Thank you for your help.",
+       "fr": "Merci de votre aide.",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Not at all. Enjoy your coffee.",
+     "end": "Pas de panique : tu as pris le retard du bon côté."
+    },
+    "z": {
+     "say": "You are welcome. Have a good journey.",
+     "end": "Tu as signalé le problème et obtenu une solution."
+    }
+   }
+  },
+  {
+   "id": "c2b",
+   "place": "library",
+   "who": "rose",
+   "v": "gb",
+   "title": "La dissertation à rendre",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "You look worried. Can I help?",
+     "o": [
+      {
+       "en": "I have to write an essay and I have not started.",
+       "fr": "Je dois écrire une dissertation et je n'ai pas commencé.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I search a book about the environment.",
+       "fr": "Je cherche un livre sur l'environnement.",
+       "go": "r",
+       "note": "« To search » demande un complément : ici, « I am looking for »."
+      },
+      {
+       "en": "I am looking for a book about the environment.",
+       "fr": "Je cherche un livre sur l'environnement.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Second shelf, on the left. When is it due?",
+     "o": [
+      {
+       "en": "Next Friday, unfortunately.",
+       "fr": "Vendredi prochain, malheureusement.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "That is still enough time. What is the subject?",
+     "o": [
+      {
+       "en": "Whether plastic should be banned.",
+       "fr": "S'il faut interdire le plastique.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "About the pollution.",
+       "fr": "Sur la pollution.",
+       "go": "c",
+       "note": "« Pollution » ne prend pas d'article ici : « about pollution »."
+      }
+     ]
+    },
+    "c": {
+     "say": "Then you will need facts, not only opinions.",
+     "o": [
+      {
+       "en": "Where can I find reliable figures?",
+       "fr": "Où puis-je trouver des chiffres fiables ?",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "I will use the internet.",
+       "fr": "Je vais utiliser internet.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Be careful: not every website can be trusted.",
+     "o": [
+      {
+       "en": "How do I know which ones to trust?",
+       "fr": "Comment savoir lesquels sont fiables ?",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "I know, I am not stupid.",
+       "fr": "Je sais, je ne suis pas bête.",
+       "go": "d",
+       "note": "Un peu sec face à quelqu'un qui t'aide."
+      }
+     ]
+    },
+    "d": {
+     "say": "Start with this report. Take notes as you read.",
+     "o": [
+      {
+       "en": "Should I copy the sentences I like?",
+       "fr": "Dois-je recopier les phrases qui me plaisent ?",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "Thank you, I will read it now.",
+       "fr": "Merci, je vais le lire tout de suite.",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "f": {
+     "say": "No. Put the ideas into your own words.",
+     "o": [
+      {
+       "en": "I understand. And if I quote?",
+       "fr": "Je comprends. Et si je cite ?",
+       "go": "h",
+       "bon": 1
+      },
+      {
+       "en": "That is harder, but I will try.",
+       "fr": "C'est plus difficile, mais je vais essayer.",
+       "go": "g",
+       "bon": 1
+      }
+     ]
+    },
+    "h": {
+     "say": "Then say where it comes from. Always.",
+     "o": [
+      {
+       "en": "Noted. Thank you for the advice.",
+       "fr": "C'est noté. Merci du conseil.",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "You will write a good essay.",
+     "end": "Tu as compris la règle des sources : citer, c'est dire d'où ça vient."
+    },
+    "g": {
+     "say": "Good luck. Come back if you get stuck.",
+     "o": [
+      {
+       "en": "I will. Thank you very much.",
+       "fr": "Je n'y manquerai pas. Merci beaucoup.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "z": {
+     "say": "That is what I am here for.",
+     "end": "Tu as demandé de l'aide et compris comment travailler une source."
+    }
+   }
+  },
+  {
+   "id": "c2c",
+   "place": "clothes",
+   "who": "rose",
+   "v": "us",
+   "title": "Un vêtement qui ne va pas",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Hello! Are you looking for something?",
+     "o": [
+      {
+       "en": "Yes, I bought this jacket here last week.",
+       "fr": "Oui, j'ai acheté cette veste ici la semaine dernière.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I search a jacket.",
+       "fr": "Je cherche une veste.",
+       "go": "r",
+       "note": "« I am looking for a jacket »."
+      },
+      {
+       "en": "I am just looking, thank you.",
+       "fr": "Je regarde seulement, merci.",
+       "go": "r",
+       "bon": 1
+      }
+     ]
+    },
+    "r": {
+     "say": "Take your time. Tell me if you need a size.",
+     "o": [
+      {
+       "en": "Actually, could I try this one on?",
+       "fr": "En fait, est-ce que je peux essayer celle-ci ?",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "In fact, I have a problem with this jacket.",
+       "fr": "En fait, j'ai un problème avec cette veste.",
+       "go": "b",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "What seems to be the problem?",
+     "o": [
+      {
+       "en": "The zip is broken already.",
+       "fr": "La fermeture éclair est déjà cassée.",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "It is too small. Could I exchange it?",
+       "fr": "Elle est trop petite. Pourrais-je l'échanger ?",
+       "go": "c",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "Of course. What size do you need?",
+     "o": [
+      {
+       "en": "One size bigger, please.",
+       "fr": "Une taille au-dessus, s'il vous plaît.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "More big.",
+       "fr": "Plus grand.",
+       "go": "e",
+       "note": "Le comparatif de « big » est « bigger », jamais « more big »."
+      }
+     ]
+    },
+    "d": {
+     "say": "I am sorry about that. Do you have the receipt?",
+     "o": [
+      {
+       "en": "Yes, here it is.",
+       "fr": "Oui, le voici.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "No, I think I have thrown it away.",
+       "fr": "Non, je crois l'avoir jeté.",
+       "go": "g"
+      }
+     ]
+    },
+    "g": {
+     "say": "Without it I can only exchange, not refund.",
+     "o": [
+      {
+       "en": "An exchange would be fine.",
+       "fr": "Un échange me conviendrait.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "That is not fair.",
+       "fr": "Ce n'est pas juste.",
+       "go": "c",
+       "note": "Mieux vaut négocier calmement : « Is there anything else you can do? »"
+      }
+     ]
+    },
+    "f": {
+     "say": "Would you prefer a refund or another jacket?",
+     "o": [
+      {
+       "en": "A refund, please.",
+       "fr": "Un remboursement, s'il vous plaît.",
+       "go": "w",
+       "bon": 1
+      },
+      {
+       "en": "Another one, if you have my size.",
+       "fr": "Une autre, si vous avez ma taille.",
+       "go": "c",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Here you are. The fitting room is on the right.",
+     "o": [
+      {
+       "en": "Thank you, I will try it on.",
+       "fr": "Merci, je vais l'essayer.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Here is your money back. Sorry again.",
+     "end": "Tu as obtenu un remboursement en restant courtois."
+    },
+    "z": {
+     "say": "Take your time. Call me if you need anything.",
+     "end": "Tu as expliqué le problème et trouvé un arrangement."
+    }
+   }
+  },
+  {
+   "id": "c2d",
+   "place": "doctor",
+   "who": "hall",
+   "v": "gb",
+   "title": "L'entorse avant le match",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "So, how did this happen?",
+     "o": [
+      {
+       "en": "I fell while I was playing football.",
+       "fr": "Je suis tombé pendant que je jouais au football.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I was falling yesterday.",
+       "fr": "Je tombais hier.",
+       "go": "b",
+       "note": "Action brève et finie : le prétérit simple, « I fell »."
+      }
+     ]
+    },
+    "b": {
+     "say": "Does it hurt when I press here?",
+     "o": [
+      {
+       "en": "Yes, a lot.",
+       "fr": "Oui, beaucoup.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "Only a little.",
+       "fr": "Seulement un peu.",
+       "go": "c",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "It is a sprain. Nothing is broken.",
+     "o": [
+      {
+       "en": "Will I be able to play on Saturday?",
+       "fr": "Est-ce que je pourrai jouer samedi ?",
+       "go": "d",
+       "bon": 1
+      },
+      {
+       "en": "I can play Saturday?",
+       "fr": "Je peux jouer samedi ?",
+       "go": "d",
+       "note": "La question d'avenir : « Will I be able to…? »"
+      }
+     ]
+    },
+    "d": {
+     "say": "I am afraid not. You should rest for a week.",
+     "o": [
+      {
+       "en": "But it is the final!",
+       "fr": "Mais c'est la finale !",
+       "go": "e"
+      },
+      {
+       "en": "All right. What should I do in the meantime?",
+       "fr": "D'accord. Que dois-je faire en attendant ?",
+       "go": "f",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "I understand. But playing now could make it worse.",
+     "o": [
+      {
+       "en": "You are right. I will wait.",
+       "fr": "Vous avez raison. Je vais attendre.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "I will play anyway.",
+       "fr": "Je jouerai quand même.",
+       "go": "x",
+       "note": "Dire qu'on n'en tiendra pas compte ferme la discussion."
+      }
+     ]
+    },
+    "x": {
+     "say": "That is your choice. But do not say I did not warn you.",
+     "o": [
+      {
+       "en": "I understand the risk.",
+       "fr": "Je comprends le risque.",
+       "go": "w"
+      },
+      {
+       "en": "Actually, I will listen to you.",
+       "fr": "Finalement, je vais vous écouter.",
+       "go": "f",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Come back if it swells up.",
+     "end": "Tu passes outre l'avis du médecin : à tes risques."
+    },
+    "f": {
+     "say": "Ice, rest, and keep the foot up.",
+     "o": [
+      {
+       "en": "How often should I put ice on it?",
+       "fr": "À quelle fréquence dois-je mettre de la glace ?",
+       "go": "g",
+       "bon": 1
+      },
+      {
+       "en": "Understood. Thank you, doctor.",
+       "fr": "Compris. Merci, docteur.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "Twenty minutes, three times a day.",
+     "o": [
+      {
+       "en": "Thank you. Should I come back next week?",
+       "fr": "Merci. Dois-je revenir la semaine prochaine ?",
+       "go": "h",
+       "bon": 1
+      }
+     ]
+    },
+    "h": {
+     "say": "Only if it still hurts on Friday.",
+     "o": [
+      {
+       "en": "All right. Thank you very much.",
+       "fr": "Très bien. Merci beaucoup.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "z": {
+     "say": "Take care of that ankle.",
+     "end": "Tu as compris le diagnostic et posé les bonnes questions."
+    }
+   }
+  },
+  {
+   "id": "c2e",
+   "place": "party",
+   "who": "mia",
+   "v": "us",
+   "title": "Organiser la fête",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "So, how many people have you invited?",
+     "o": [
+      {
+       "en": "About fifteen, but some of them cannot come.",
+       "fr": "Une quinzaine, mais certains ne peuvent pas venir.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Fifteen persons.",
+       "fr": "Quinze personnes.",
+       "go": "b",
+       "note": "Le pluriel courant de « person » est « people »."
+      }
+     ]
+    },
+    "b": {
+     "say": "Do you need a hand with anything?",
+     "o": [
+      {
+       "en": "That would be great, actually.",
+       "fr": "Ce serait super, en fait.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "No, everything is ready.",
+       "fr": "Non, tout est prêt.",
+       "go": "d",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "What shall I bring?",
+     "o": [
+      {
+       "en": "Something to drink would be perfect.",
+       "fr": "Quelque chose à boire serait parfait.",
+       "go": "e",
+       "bon": 1
+      },
+      {
+       "en": "Bring what you want.",
+       "fr": "Apporte ce que tu veux.",
+       "go": "e",
+       "note": "« Whatever you like » est plus aimable que « what you want »."
+      }
+     ]
+    },
+    "d": {
+     "say": "Really? Even the music?",
+     "o": [
+      {
+       "en": "Now that you mention it, no.",
+       "fr": "Maintenant que tu le dis, non.",
+       "go": "c",
+       "bon": 1
+      },
+      {
+       "en": "Oh. I had forgotten about that.",
+       "fr": "Oh. J'avais oublié ça.",
+       "go": "c",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Done. What time should I arrive?",
+     "o": [
+      {
+       "en": "Around four, if that suits you.",
+       "fr": "Vers quatre heures, si ça te va.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "At four hours.",
+       "fr": "À quatre heures.",
+       "go": "f",
+       "note": "L'heure se dit « at four », sans « hours »."
+      }
+     ]
+    },
+    "f": {
+     "say": "Perfect. Is it a surprise for your brother?",
+     "o": [
+      {
+       "en": "Yes, so do not say a word!",
+       "fr": "Oui, alors pas un mot !",
+       "go": "g",
+       "bon": 1
+      },
+      {
+       "en": "No, he knows everything already.",
+       "fr": "Non, il sait déjà tout.",
+       "go": "h",
+       "bon": 1
+      }
+     ]
+    },
+    "g": {
+     "say": "My lips are sealed. See you Saturday!",
+     "o": [
+      {
+       "en": "Thanks. I am really looking forward to it.",
+       "fr": "Merci. J'ai vraiment hâte.",
+       "go": "z",
+       "bon": 1
+      }
+     ]
+    },
+    "h": {
+     "say": "That is a shame. Surprises are the best part.",
+     "o": [
+      {
+       "en": "True, but he guessed on his own.",
+       "fr": "C'est vrai, mais il a deviné tout seul.",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "Then we will surprise him with the cake!",
+     "end": "La surprise est éventée, mais la fête tient debout."
+    },
+    "z": {
+     "say": "See you on Saturday, then!",
+     "end": "Tu as organisé la fête et réparti les tâches."
+    }
+   }
+  },
+  {
+   "id": "c2f",
+   "place": "school",
+   "who": "hall",
+   "v": "gb",
+   "title": "Un devoir rendu en retard",
+   "start": "a",
+   "n": {
+    "a": {
+     "say": "Your essay was due on Monday. What happened?",
+     "o": [
+      {
+       "en": "I am sorry. I underestimated how long it would take.",
+       "fr": "Je suis désolé. J'ai sous-estimé le temps nécessaire.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "I forgot it.",
+       "fr": "Je l'ai oublié.",
+       "go": "c"
+      },
+      {
+       "en": "My computer broke down on Sunday.",
+       "fr": "Mon ordinateur est tombé en panne dimanche.",
+       "go": "d",
+       "bon": 1
+      }
+     ]
+    },
+    "c": {
+     "say": "That happens. But you should have told me.",
+     "o": [
+      {
+       "en": "You are right. I should have warned you.",
+       "fr": "Vous avez raison. J'aurais dû vous prévenir.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "It is not my fault.",
+       "fr": "Ce n'est pas ma faute.",
+       "go": "b",
+       "note": "Reconnaître sa part désamorce bien mieux la situation."
+      }
+     ]
+    },
+    "d": {
+     "say": "Did you lose everything?",
+     "o": [
+      {
+       "en": "No, I had saved most of it.",
+       "fr": "Non, j'en avais sauvegardé l'essentiel.",
+       "go": "b",
+       "bon": 1
+      },
+      {
+       "en": "Yes, I must start again from scratch.",
+       "fr": "Oui, je dois tout reprendre de zéro.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "b": {
+     "say": "How much have you written so far?",
+     "o": [
+      {
+       "en": "About two thirds of it.",
+       "fr": "Environ les deux tiers.",
+       "go": "f",
+       "bon": 1
+      },
+      {
+       "en": "Only the introduction, I am afraid.",
+       "fr": "Seulement l'introduction, hélas.",
+       "go": "e",
+       "bon": 1
+      }
+     ]
+    },
+    "e": {
+     "say": "Then let us be realistic. When can you hand it in?",
+     "o": [
+      {
+       "en": "Could I have until Friday?",
+       "fr": "Pourrais-je avoir jusqu'à vendredi ?",
+       "go": "g",
+       "bon": 1
+      },
+      {
+       "en": "I give it tomorrow.",
+       "fr": "Je le rends demain.",
+       "go": "g",
+       "note": "« I will hand it in tomorrow » : on annonce l'avenir avec « will »."
+      }
+     ]
+    },
+    "f": {
+     "say": "That is not bad. Finish it for tomorrow.",
+     "o": [
+      {
+       "en": "I will. Thank you for understanding.",
+       "fr": "Je le ferai. Merci de votre compréhension.",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "Okay.",
+       "fr": "D'accord.",
+       "go": "z",
+       "note": "Un remerciement serait bienvenu après un délai accordé."
+      }
+     ]
+    },
+    "g": {
+     "say": "Friday, then. But no later.",
+     "o": [
+      {
+       "en": "Understood. Thank you, sir.",
+       "fr": "Entendu. Merci, monsieur.",
+       "go": "z",
+       "bon": 1
+      },
+      {
+       "en": "Thank you. It will be on your desk on Friday.",
+       "fr": "Merci. Il sera sur votre bureau vendredi.",
+       "go": "w",
+       "bon": 1
+      }
+     ]
+    },
+    "w": {
+     "say": "I will hold you to that.",
+     "end": "Tu as obtenu un délai : maintenant il faut s'y tenir."
+    },
+    "z": {
+     "say": "Good. I will be looking out for it.",
+     "end": "Tu as assumé le retard et négocié un délai."
+    }
+   }
+  }
  ]
 }
